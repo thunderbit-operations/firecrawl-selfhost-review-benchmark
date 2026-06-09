@@ -1,0 +1,24 @@
+{
+  "target": {
+    "name": "firecrawl_test_site",
+    "url": "https://firecrawl-test-site.vercel.app",
+    "category": "Firecrawl-maintained test site",
+    "expected_terms": [
+      "Firecrawl Test Site",
+      "stable",
+      "scraping"
+    ]
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 619.78,
+    "size_download": 8128,
+    "content_type": "text/html;",
+    "effective_url": "charset=utf-8 https://firecrawl-test-site.vercel.app/",
+    "bytes": 8128,
+    "sample": "<!DOCTYPE html><html lang=\"en\"> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><link rel=\"icon\" href=\"/favicon.png\"><link rel=\"sitemap\" href=\"/sitemap-index.xml\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"Firecrawl Test Website\" href=\"https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/rss.xml\"><meta name=\"generator\" content=\"Astro v5.16.0\"><link rel=\"preload\" href=\"/fonts/atkinson-regular.woff\" as=\"font\" type=\"font/woff\" cross",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

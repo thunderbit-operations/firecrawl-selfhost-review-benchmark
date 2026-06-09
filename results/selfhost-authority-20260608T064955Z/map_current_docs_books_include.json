@@ -1,0 +1,36 @@
+{
+  "test": {
+    "name": "current_docs_books_include",
+    "url": "https://books.toscrape.com/",
+    "payload": {
+      "sitemap": "include",
+      "includeSubdomains": false,
+      "ignoreQueryParameters": true,
+      "limit": 30,
+      "timeout": 30000
+    },
+    "style": "current-docs-style"
+  },
+  "payload": {
+    "url": "https://books.toscrape.com/",
+    "sitemap": "include",
+    "includeSubdomains": false,
+    "ignoreQueryParameters": true,
+    "limit": 30,
+    "timeout": 30000
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 1791.19,
+    "bytes": 127,
+    "json": {
+      "success": true,
+      "links": [],
+      "warning": "Only 0 result(s) found. For broader coverage, try mapping the base domain: toscrape.com"
+    },
+    "raw_sample": "{\"success\":true,\"links\":[],\"warning\":\"Only 0 result(s) found. For broader coverage, try mapping the base domain: toscrape.com\"}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

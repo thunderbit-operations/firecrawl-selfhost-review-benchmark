@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "status_code": 200,
+  "elapsed_ms": 7.18,
+  "bytes": 76,
+  "json": {
+    "message": "Firecrawl API",
+    "documentation_url": "https://docs.firecrawl.dev"
+  },
+  "raw_sample": "{\"message\":\"Firecrawl API\",\"documentation_url\":\"https://docs.firecrawl.dev\"}",
+  "curl_returncode": 0,
+  "curl_stderr": ""
+}

@@ -1,0 +1,37 @@
+{
+  "test": {
+    "name": "summary_without_llm_key",
+    "url": "https://example.com",
+    "payload": {
+      "formats": [
+        "summary"
+      ],
+      "onlyMainContent": true,
+      "maxAge": 0,
+      "timeout": 45000
+    }
+  },
+  "payload": {
+    "url": "https://example.com",
+    "formats": [
+      "summary"
+    ],
+    "onlyMainContent": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": false,
+    "status_code": 500,
+    "elapsed_ms": 585.32,
+    "bytes": 157,
+    "json": {
+      "success": false,
+      "code": "UNKNOWN_ERROR",
+      "error": "An error occurred. Please check your logs for more details. Error ID: 019ea600-7cd6-7188-a441-32fbdd4ff0f9"
+    },
+    "raw_sample": "{\"success\":false,\"code\":\"UNKNOWN_ERROR\",\"error\":\"An error occurred. Please check your logs for more details. Error ID: 019ea600-7cd6-7188-a441-32fbdd4ff0f9\"}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

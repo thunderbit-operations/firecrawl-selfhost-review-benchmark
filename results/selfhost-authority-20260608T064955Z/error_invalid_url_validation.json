@@ -1,0 +1,35 @@
+{
+  "test": {
+    "name": "invalid_url_validation",
+    "payload": {
+      "url": "not-a-url",
+      "formats": [
+        "markdown"
+      ],
+      "timeout": 10000
+    }
+  },
+  "result": {
+    "ok": false,
+    "status_code": 400,
+    "elapsed_ms": 2.91,
+    "bytes": 221,
+    "json": {
+      "success": false,
+      "code": "BAD_REQUEST",
+      "error": "URL must have a valid top-level domain or be a valid path",
+      "details": [
+        {
+          "code": "custom",
+          "path": [
+            "url"
+          ],
+          "message": "URL must have a valid top-level domain or be a valid path"
+        }
+      ]
+    },
+    "raw_sample": "{\"success\":false,\"code\":\"BAD_REQUEST\",\"error\":\"URL must have a valid top-level domain or be a valid path\",\"details\":[{\"code\":\"custom\",\"path\":[\"url\"],\"message\":\"URL must have a valid top-level domain or be a valid path\"}]}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

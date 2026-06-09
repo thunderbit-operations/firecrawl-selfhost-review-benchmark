@@ -1,0 +1,23 @@
+{
+  "target": {
+    "name": "books_product",
+    "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "category": "ecommerce product page",
+    "expected_terms": [
+      "A Light in the Attic",
+      "Product Description"
+    ]
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 627.09,
+    "size_download": 9279,
+    "content_type": "text/html",
+    "effective_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "bytes": 9279,
+    "sample": "\n\n<!DOCTYPE html>\n<!--[if lt IE 7]>      <html lang=\"en-us\" class=\"no-js lt-ie9 lt-ie8 lt-ie7\"> <![endif]-->\n<!--[if IE 7]>         <html lang=\"en-us\" class=\"no-js lt-ie9 lt-ie8\"> <![endif]-->\n<!--[if IE 8]>         <html lang=\"en-us\" class=\"no-js lt-ie9\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html lang=\"en-us\" class=\"no-js\"> <!--<![endif]-->\n    <head>\n        <title>\n    A Light in the Attic | Books to Scrape - Sandbox\n</title>\n\n        <meta http-equiv=\"content-type\" content=\"text/html; charse",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

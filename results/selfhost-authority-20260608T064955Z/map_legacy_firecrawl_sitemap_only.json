@@ -1,0 +1,47 @@
+{
+  "test": {
+    "name": "legacy_firecrawl_sitemap_only",
+    "url": "https://docs.firecrawl.dev",
+    "payload": {
+      "ignoreSitemap": false,
+      "sitemapOnly": true,
+      "includeSubdomains": false,
+      "limit": 30,
+      "timeout": 30000
+    },
+    "style": "local-openapi-style"
+  },
+  "payload": {
+    "url": "https://docs.firecrawl.dev",
+    "ignoreSitemap": false,
+    "sitemapOnly": true,
+    "includeSubdomains": false,
+    "limit": 30,
+    "timeout": 30000
+  },
+  "result": {
+    "ok": false,
+    "status_code": 400,
+    "elapsed_ms": 3.02,
+    "bytes": 296,
+    "json": {
+      "success": false,
+      "code": "BAD_REQUEST",
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes",
+      "details": [
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "ignoreSitemap",
+            "sitemapOnly"
+          ],
+          "path": [],
+          "message": "Unrecognized keys: \"ignoreSitemap\", \"sitemapOnly\""
+        }
+      ]
+    },
+    "raw_sample": "{\"success\":false,\"code\":\"BAD_REQUEST\",\"error\":\"Unrecognized key in body -- please review the v2 API documentation for request body changes\",\"details\":[{\"code\":\"unrecognized_keys\",\"keys\":[\"ignoreSitemap\",\"sitemapOnly\"],\"path\":[],\"message\":\"Unrecognized keys: \\\"ignoreSitemap\\\", \\\"sitemapOnly\\\"\"}]}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

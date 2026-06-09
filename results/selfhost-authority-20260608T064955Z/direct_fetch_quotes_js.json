@@ -1,0 +1,23 @@
+{
+  "target": {
+    "name": "quotes_js",
+    "url": "https://quotes.toscrape.com/js/",
+    "category": "JavaScript-rendered practice site",
+    "expected_terms": [
+      "Quotes to Scrape",
+      "Goodreads"
+    ]
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 649.13,
+    "size_download": 5808,
+    "content_type": "text/html;",
+    "effective_url": "charset=utf-8 https://quotes.toscrape.com/js/",
+    "bytes": 5808,
+    "sample": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<title>Quotes to Scrape</title>\n    <link rel=\"stylesheet\" href=\"/static/bootstrap.min.css\">\n    <link rel=\"stylesheet\" href=\"/static/main.css\">\n    \n    \n</head>\n<body>\n    <div class=\"container\">\n        <div class=\"row header-box\">\n            <div class=\"col-md-8\">\n                <h1>\n                    <a href=\"/\" style=\"text-decoration: none\">Quotes to Scrape</a>\n                </h1>\n            </div>\n            <div cla",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

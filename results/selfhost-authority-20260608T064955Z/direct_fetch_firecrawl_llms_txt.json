@@ -1,0 +1,23 @@
+{
+  "target": {
+    "name": "firecrawl_llms_txt",
+    "url": "https://docs.firecrawl.dev/llms.txt",
+    "category": "plain text docs manifest",
+    "expected_terms": [
+      "Firecrawl",
+      "docs"
+    ]
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 875.29,
+    "size_download": 21652,
+    "content_type": "text/plain;",
+    "effective_url": "charset=utf-8 https://docs.firecrawl.dev/llms.txt",
+    "bytes": 21652,
+    "sample": "# Firecrawl Docs\n\n## Docs\n\n- [FIRE-1 Agent (Beta)](https://docs.firecrawl.dev/agents/fire-1-extract.md): FIRE-1 is an AI agent that enables intelligent navigation and interaction with web pages\n- [Build with AI](https://docs.firecrawl.dev/ai-onboarding.md): Everything you need to onboard your AI agent to Firecrawl.\n- [Agent Auth (WorkOS ID-JAG)](https://docs.firecrawl.dev/ai-onboarding/agent-auth.md): Register a Firecrawl API key via WorkOS ID-JAG agent auth. Discovery and links to auth.md.\n- [A",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "target": {
+    "name": "dummy_pdf",
+    "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "category": "PDF file",
+    "expected_terms": [
+      "dummy",
+      "PDF"
+    ]
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 514.53,
+    "size_download": 13264,
+    "content_type": "application/pdf;",
+    "effective_url": "qs=0.001 https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "bytes": 13264,
+    "sample": "%PDF-1.4\n%äüöß\n2 0 obj\n<</Length 3 0 R/Filter/FlateDecode>>\nstream\nx�=��\n\u00021\fE����v\u0011���0\b\u000e�~��\u000f�\u0000\u0017���߷��d�{r\u0012\"X�\r��²�G\n�\u0019�\r�\u001d^�Y��AS!��0X�r�bVhl�\u001d��8��\u000f(O�vN�3J�$o�z\f\u001c6\u0010��Сw���$ɝj�O��Q��N�f��\u0001˒(\n\nendstream\nendobj\n\n3 0 obj\n134\nendobj\n\n5 0 obj\n<</Length 6 0 R/Filter/FlateDecode/Length1 23164>>\nstream\nx��|y|[Օ���=-v�Ȼ�E�Q�*^��q\u0016\u0013��BR7�\u0013;�\u000e��,+��m)�\u0014\u0013�&a+`��ai)L1��m#�\u0001�\u0004\u001a\u0003e��P�a��N\u0019�k�����t(eZb����y#�ig~�>�_��w�=�l��s�}O�\u0015\u001c\u000ey(�\u000e�BN��˿$13��������\u0005�?ܞ�\u0014�i\"Ӛ��=�_x���#��#2�t�����J��.Q",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

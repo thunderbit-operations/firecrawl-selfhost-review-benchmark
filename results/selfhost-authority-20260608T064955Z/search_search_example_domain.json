@@ -1,0 +1,32 @@
+{
+  "test": {
+    "name": "search_example_domain",
+    "payload": {
+      "query": "Example Domain",
+      "limit": 2,
+      "timeout": 30000,
+      "scrapeOptions": {
+        "formats": [
+          "markdown"
+        ],
+        "onlyMainContent": true,
+        "maxAge": 0
+      }
+    }
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 205.38,
+    "bytes": 86,
+    "json": {
+      "success": true,
+      "data": {},
+      "creditsUsed": 0,
+      "id": "019ea601-6a0a-724a-ba54-43c129b5e907"
+    },
+    "raw_sample": "{\"success\":true,\"data\":{},\"creditsUsed\":0,\"id\":\"019ea601-6a0a-724a-ba54-43c129b5e907\"}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

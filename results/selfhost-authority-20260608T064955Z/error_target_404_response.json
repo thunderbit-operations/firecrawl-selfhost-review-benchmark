@@ -1,0 +1,43 @@
+{
+  "test": {
+    "name": "target_404_response",
+    "payload": {
+      "url": "https://example.com/not-found",
+      "formats": [
+        "markdown"
+      ],
+      "onlyMainContent": true,
+      "maxAge": 0,
+      "timeout": 10000
+    }
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 465.78,
+    "bytes": 585,
+    "json": {
+      "success": true,
+      "data": {
+        "markdown": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)",
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1",
+          "title": "Example Domain",
+          "language": "en",
+          "scrapeId": "019ea601-6aeb-7033-89bb-e8a83c5ba458",
+          "sourceURL": "https://example.com/not-found",
+          "url": "https://example.com/not-found",
+          "statusCode": 404,
+          "error": "Not Found",
+          "contentType": "text/html",
+          "proxyUsed": "basic",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        }
+      }
+    },
+    "raw_sample": "{\"success\":true,\"data\":{\"markdown\":\"Example Domain\\n==============\\n\\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\\n\\n[Learn more](https://iana.org/domains/example)\",\"metadata\":{\"viewport\":\"width=device-width, initial-scale=1\",\"title\":\"Example Domain\",\"language\":\"en\",\"scrapeId\":\"019ea601-6aeb-7033-89bb-e8a83c5ba458\",\"sourceURL\":\"https://example.com/not-found\",\"url\":\"https://example.com/not-found\",\"statusCode\":404,\"error\":\"Not Found\",\"contentType\":\"text/html\",\"proxyUsed\":\"basic\",\"creditsUsed\":1,\"concurrencyLimited\":false}}}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

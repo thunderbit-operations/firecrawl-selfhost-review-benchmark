@@ -1,0 +1,278 @@
+{
+  "test": {
+    "name": "batch_scrape_three_small_urls",
+    "payload": {
+      "urls": [
+        "https://example.com",
+        "https://quotes.toscrape.com/",
+        "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+      ],
+      "formats": [
+        "markdown",
+        "links"
+      ],
+      "onlyMainContent": true,
+      "ignoreInvalidURLs": true,
+      "maxAge": 0,
+      "timeout": 45000
+    }
+  },
+  "payload": {
+    "urls": [
+      "https://example.com",
+      "https://quotes.toscrape.com/",
+      "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+    ],
+    "formats": [
+      "markdown",
+      "links"
+    ],
+    "onlyMainContent": true,
+    "ignoreInvalidURLs": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "start_result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 14.62,
+    "bytes": 160,
+    "json": {
+      "success": true,
+      "id": "019ea601-321f-7480-a212-e26cf20c7134",
+      "url": "http://localhost:3002/v2/batch/scrape/019ea601-321f-7480-a212-e26cf20c7134",
+      "invalidURLs": []
+    },
+    "raw_sample": "{\"success\":true,\"id\":\"019ea601-321f-7480-a212-e26cf20c7134\",\"url\":\"http://localhost:3002/v2/batch/scrape/019ea601-321f-7480-a212-e26cf20c7134\",\"invalidURLs\":[]}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  },
+  "final_result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 13.38,
+    "bytes": 11705,
+    "json": {
+      "success": true,
+      "status": "completed",
+      "completed": 3,
+      "total": 3,
+      "creditsUsed": -1,
+      "expiresAt": "2026-06-09T06:52:51.000Z",
+      "data": [
+        {
+          "links": [
+            "https://books.toscrape.com/index.html",
+            "https://books.toscrape.com/catalogue/category/books_1/index.html",
+            "https://books.toscrape.com/catalogue/category/books/poetry_23/index.html"
+          ],
+          "markdown": "*   [Home](https://books.toscrape.com/index.html)\n    \n*   [Books](https://books.toscrape.com/catalogue/category/books_1/index.html)\n    \n*   [Poetry](https://books.toscrape.com/catalogue/category/books/poetry_23/index.html)\n    \n*   A Light in the Attic\n\n![A Light in the Attic](https://books.toscrape.com/media/cache/fe/72/fe72f0532301ec28892ae79a629a293c.jpg)\n\nA Light in the Attic\n====================\n\n£51.77\n\nIn stock (22 available)\n\n* * *\n\n**Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.\n\nProduct Description\n-------------------\n\nIt's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love th It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love that Silverstein. Need proof of his genius? RockabyeRockabye baby, in the treetopDon't you know a treetopIs no safe place to rock?And who put you up there,And your cradle, too?Baby, I think someone down here'sGot it in for you. Shel, you never sounded so good. ...more\n\nProduct Information\n-------------------\n\n|     |     |\n| --- | --- |\n| UPC | a897fe39b1053632 |\n| Product Type | Books |\n| Price (excl. tax) | £51.77 |\n| Price (incl. tax) | £51.77 |\n| Tax | £0.00 |\n| Availability | In stock (22 available) |\n| Number of reviews | 0   |",
+          "metadata": {
+            "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+            "title": "\n    A Light in the Attic | Books to Scrape - Sandbox\n",
+            "robots": "NOARCHIVE,NOCACHE",
+            "created": "24th Jun 2016 09:29",
+            "favicon": "https://books.toscrape.com/static/oscar/favicon.ico",
+            "language": "en-us",
+            "scrapeId": "019ea601-3224-71ab-8989-9f38a0386338",
+            "viewport": "width=device-width",
+            "proxyUsed": "basic",
+            "sourceURL": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+            "statusCode": 200,
+            "contentType": "text/html",
+            "creditsUsed": 1,
+            "description": "\n    It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love th It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love that Silverstein. Need proof of his genius? RockabyeRockabye baby, in the treetopDon't you know a treetopIs no safe place to rock?And who put you up there,And your cradle, too?Baby, I think someone down here'sGot it in for you. Shel, you never sounded so good. ...more\n"
+          }
+        },
+        {
+          "links": [
+            "https://iana.org/domains/example"
+          ],
+          "markdown": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)",
+          "metadata": {
+            "url": "https://example.com",
+            "title": "Example Domain",
+            "language": "en",
+            "scrapeId": "019ea601-3223-76ae-8bf1-8f36e8656608",
+            "viewport": "width=device-width, initial-scale=1",
+            "proxyUsed": "basic",
+            "sourceURL": "https://example.com",
+            "statusCode": 200,
+            "contentType": "text/html",
+            "creditsUsed": 1
+          }
+        },
+        {
+          "links": [
+            "https://quotes.toscrape.com/",
+            "https://quotes.toscrape.com/login",
+            "https://quotes.toscrape.com/author/Albert-Einstein",
+            "https://quotes.toscrape.com/tag/change/page/1/",
+            "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+            "https://quotes.toscrape.com/tag/thinking/page/1/",
+            "https://quotes.toscrape.com/tag/world/page/1/",
+            "https://quotes.toscrape.com/author/J-K-Rowling",
+            "https://quotes.toscrape.com/tag/abilities/page/1/",
+            "https://quotes.toscrape.com/tag/choices/page/1/",
+            "https://quotes.toscrape.com/tag/inspirational/page/1/",
+            "https://quotes.toscrape.com/tag/life/page/1/",
+            "https://quotes.toscrape.com/tag/live/page/1/",
+            "https://quotes.toscrape.com/tag/miracle/page/1/",
+            "https://quotes.toscrape.com/tag/miracles/page/1/",
+            "https://quotes.toscrape.com/author/Jane-Austen",
+            "https://quotes.toscrape.com/tag/aliteracy/page/1/",
+            "https://quotes.toscrape.com/tag/books/page/1/",
+            "https://quotes.toscrape.com/tag/classic/page/1/",
+            "https://quotes.toscrape.com/tag/humor/page/1/",
+            "https://quotes.toscrape.com/author/Marilyn-Monroe",
+            "https://quotes.toscrape.com/tag/be-yourself/page/1/",
+            "https://quotes.toscrape.com/tag/adulthood/page/1/",
+            "https://quotes.toscrape.com/tag/success/page/1/",
+            "https://quotes.toscrape.com/tag/value/page/1/",
+            "https://quotes.toscrape.com/author/Andre-Gide",
+            "https://quotes.toscrape.com/tag/love/page/1/",
+            "https://quotes.toscrape.com/author/Thomas-A-Edison",
+            "https://quotes.toscrape.com/tag/edison/page/1/",
+            "https://quotes.toscrape.com/tag/failure/page/1/",
+            "https://quotes.toscrape.com/tag/paraphrased/page/1/",
+            "https://quotes.toscrape.com/author/Eleanor-Roosevelt",
+            "https://quotes.toscrape.com/tag/misattributed-eleanor-roosevelt/page/1/",
+            "https://quotes.toscrape.com/author/Steve-Martin",
+            "https://quotes.toscrape.com/tag/obvious/page/1/",
+            "https://quotes.toscrape.com/tag/simile/page/1/",
+            "https://quotes.toscrape.com/tag/love/",
+            "https://quotes.toscrape.com/tag/inspirational/",
+            "https://quotes.toscrape.com/tag/life/",
+            "https://quotes.toscrape.com/tag/humor/",
+            "https://quotes.toscrape.com/tag/books/",
+            "https://quotes.toscrape.com/tag/reading/",
+            "https://quotes.toscrape.com/tag/friendship/",
+            "https://quotes.toscrape.com/tag/friends/",
+            "https://quotes.toscrape.com/tag/truth/",
+            "https://quotes.toscrape.com/tag/simile/"
+          ],
+          "markdown": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein [(about)](https://quotes.toscrape.com/author/Albert-Einstein)\n\nTags: [change](https://quotes.toscrape.com/tag/change/page/1/)\n [deep-thoughts](https://quotes.toscrape.com/tag/deep-thoughts/page/1/)\n [thinking](https://quotes.toscrape.com/tag/thinking/page/1/)\n [world](https://quotes.toscrape.com/tag/world/page/1/)\n\n“It is our choices, Harry, that show what we truly are, far more than our abilities.” by J.K. Rowling [(about)](https://quotes.toscrape.com/author/J-K-Rowling)\n\nTags: [abilities](https://quotes.toscrape.com/tag/abilities/page/1/)\n [choices](https://quotes.toscrape.com/tag/choices/page/1/)\n\n“There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.” by Albert Einstein [(about)](https://quotes.toscrape.com/author/Albert-Einstein)\n\nTags: [inspirational](https://quotes.toscrape.com/tag/inspirational/page/1/)\n [life](https://quotes.toscrape.com/tag/life/page/1/)\n [live](https://quotes.toscrape.com/tag/live/page/1/)\n [miracle](https://quotes.toscrape.com/tag/miracle/page/1/)\n [miracles](https://quotes.toscrape.com/tag/miracles/page/1/)\n\n“The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.” by Jane Austen [(about)](https://quotes.toscrape.com/author/Jane-Austen)\n\nTags: [aliteracy](https://quotes.toscrape.com/tag/aliteracy/page/1/)\n [books](https://quotes.toscrape.com/tag/books/page/1/)\n [classic](https://quotes.toscrape.com/tag/classic/page/1/)\n [humor](https://quotes.toscrape.com/tag/humor/page/1/)\n\n“Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.” by Marilyn Monroe [(about)](https://quotes.toscrape.com/author/Marilyn-Monroe)\n\nTags: [be-yourself](https://quotes.toscrape.com/tag/be-yourself/page/1/)\n [inspirational](https://quotes.toscrape.com/tag/inspirational/page/1/)\n\n“Try not to become a man of success. Rather become a man of value.” by Albert Einstein [(about)](https://quotes.toscrape.com/author/Albert-Einstein)\n\nTags: [adulthood](https://quotes.toscrape.com/tag/adulthood/page/1/)\n [success](https://quotes.toscrape.com/tag/success/page/1/)\n [value](https://quotes.toscrape.com/tag/value/page/1/)\n\n“It is better to be hated for what you are than to be loved for what you are not.” by André Gide [(about)](https://quotes.toscrape.com/author/Andre-Gide)\n\nTags: [life](https://quotes.toscrape.com/tag/life/page/1/)\n [love](https://quotes.toscrape.com/tag/love/page/1/)\n\n“I have not failed. I've just found 10,000 ways that won't work.” by Thomas A. Edison [(about)](https://quotes.toscrape.com/author/Thomas-A-Edison)\n\nTags: [edison](https://quotes.toscrape.com/tag/edison/page/1/)\n [failure](https://quotes.toscrape.com/tag/failure/page/1/)\n [inspirational](https://quotes.toscrape.com/tag/inspirational/page/1/)\n [paraphrased](https://quotes.toscrape.com/tag/paraphrased/page/1/)\n\n“A woman is like a tea bag; you never know how strong it is until it's in hot water.” by Eleanor Roosevelt [(about)](https://quotes.toscrape.com/author/Eleanor-Roosevelt)\n\nTags: [misattributed-eleanor-roosevelt](https://quotes.toscrape.com/tag/misattributed-eleanor-roosevelt/page/1/)\n\n“A day without sunshine is like, you know, night.” by Steve Martin [(about)](https://quotes.toscrape.com/author/Steve-Martin)\n\nTags: [humor](https://quotes.toscrape.com/tag/humor/page/1/)\n [obvious](https://quotes.toscrape.com/tag/obvious/page/1/)\n [simile](https://quotes.toscrape.com/tag/simile/page/1/)\n\nTop Ten tags\n------------\n\n[love](https://quotes.toscrape.com/tag/love/) [inspirational](https://quotes.toscrape.com/tag/inspirational/) [life](https://quotes.toscrape.com/tag/life/) [humor](https://quotes.toscrape.com/tag/humor/) [books](https://quotes.toscrape.com/tag/books/) [reading](https://quotes.toscrape.com/tag/reading/) [friendship](https://quotes.toscrape.com/tag/friendship/) [friends](https://quotes.toscrape.com/tag/friends/) [truth](https://quotes.toscrape.com/tag/truth/) [simile](https://quotes.toscrape.com/tag/simile/)",
+          "metadata": {
+            "url": "https://quotes.toscrape.com/",
+            "title": "Quotes to Scrape",
+            "keywords": [
+              "change,deep-thoughts,thinking,world",
+              "abilities,choices",
+              "inspirational,life,live,miracle,miracles",
+              "aliteracy,books,classic,humor",
+              "be-yourself,inspirational",
+              "adulthood,success,value",
+              "life,love",
+              "edison,failure,inspirational,paraphrased",
+              "misattributed-eleanor-roosevelt",
+              "humor,obvious,simile"
+            ],
+            "language": "en",
+            "scrapeId": "019ea601-3223-76ae-8bf1-90b7ab76a277",
+            "proxyUsed": "basic",
+            "sourceURL": "https://quotes.toscrape.com/",
+            "statusCode": 200,
+            "contentType": "text/html; charset=utf-8",
+            "creditsUsed": 1
+          }
+        }
+      ]
+    },
+    "raw_sample": "{\"success\":true,\"status\":\"completed\",\"completed\":3,\"total\":3,\"creditsUsed\":-1,\"expiresAt\":\"2026-06-09T06:52:51.000Z\",\"data\":[{\"links\":[\"https://books.toscrape.com/index.html\",\"https://books.toscrape.com/catalogue/category/books_1/index.html\",\"https://books.toscrape.com/catalogue/category/books/poetry_23/index.html\"],\"markdown\":\"*   [Home](https://books.toscrape.com/index.html)\\n    \\n*   [Books](https://books.toscrape.com/catalogue/category/books_1/index.html)\\n    \\n*   [Poetry](https://books.toscrape.com/catalogue/category/books/poetry_23/index.html)\\n    \\n*   A Light in the Attic\\n\\n![A Light in the Attic](https://books.toscrape.com/media/cache/fe/72/fe72f0532301ec28892ae79a629a293c.jpg)\\n\\nA Light in the Attic\\n====================\\n\\n£51.77\\n\\nIn stock (22 available)\\n\\n* * *\\n\\n**Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.\\n\\nProduct Description\\n-------------------\\n\\nIt's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates its 20th anniversary with this special edition. Silverstein's humorous and creative verse can amuse the dowdiest of readers. Lemon-faced adults and fidgety kids sit still and read these rhythmic words and laugh and smile and love th It's hard to imagine a world without A Light in the Attic. This now-classic collection of poetry and drawings from Shel Silverstein celebrates i",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  },
+  "polls": [
+    {
+      "poll": 1,
+      "status_code": 200,
+      "elapsed_ms": 14.66,
+      "status": "scraping",
+      "completed": 3,
+      "total": 3,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 2,
+      "status_code": 200,
+      "elapsed_ms": 12.65,
+      "status": "scraping",
+      "completed": 3,
+      "total": 3,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 3,
+      "status_code": 200,
+      "elapsed_ms": 12.15,
+      "status": "scraping",
+      "completed": 3,
+      "total": 3,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 4,
+      "status_code": 200,
+      "elapsed_ms": 12.64,
+      "status": "scraping",
+      "completed": 3,
+      "total": 3,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 5,
+      "status_code": 200,
+      "elapsed_ms": 39.67,
+      "status": "scraping",
+      "completed": 3,
+      "total": 3,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 6,
+      "status_code": 200,
+      "elapsed_ms": 15.83,
+      "status": "scraping",
+      "completed": 3,
+      "total": 3,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 7,
+      "status_code": 200,
+      "elapsed_ms": 13.38,
+      "status": "completed",
+      "completed": 3,
+      "total": 3,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    }
+  ]
+}

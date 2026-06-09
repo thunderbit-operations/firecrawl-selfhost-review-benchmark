@@ -1,0 +1,51 @@
+{
+  "test": {
+    "name": "screenshot_viewport",
+    "url": "https://example.com",
+    "payload": {
+      "formats": [
+        {
+          "type": "screenshot",
+          "fullPage": false,
+          "quality": 60,
+          "viewport": {
+            "width": 800,
+            "height": 600
+          }
+        }
+      ],
+      "maxAge": 0,
+      "timeout": 45000
+    }
+  },
+  "payload": {
+    "url": "https://example.com",
+    "formats": [
+      {
+        "type": "screenshot",
+        "fullPage": false,
+        "quality": 60,
+        "viewport": {
+          "width": 800,
+          "height": 600
+        }
+      }
+    ],
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": false,
+    "status_code": 500,
+    "elapsed_ms": 8.36,
+    "bytes": 489,
+    "json": {
+      "success": false,
+      "code": "SCRAPE_ALL_ENGINES_FAILED",
+      "error": "All scraping engines failed to retrieve content from this URL. Engines tried: []. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. Check your server logs for more detailed error information from each engine."
+    },
+    "raw_sample": "{\"success\":false,\"code\":\"SCRAPE_ALL_ENGINES_FAILED\",\"error\":\"All scraping engines failed to retrieve content from this URL. Engines tried: []. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. Check your server logs for more detailed error information from each engine.\"}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

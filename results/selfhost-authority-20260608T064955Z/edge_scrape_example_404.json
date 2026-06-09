@@ -1,0 +1,52 @@
+{
+  "target": {
+    "name": "example_404",
+    "url": "https://example.com/not-found",
+    "category": "404 response",
+    "expected_terms": [],
+    "expected_error": true,
+    "expected_target_status": 404
+  },
+  "payload": {
+    "url": "https://example.com/not-found",
+    "formats": [
+      "markdown",
+      "links"
+    ],
+    "onlyMainContent": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 600.95,
+    "bytes": 630,
+    "json": {
+      "success": true,
+      "data": {
+        "markdown": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)",
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1",
+          "language": "en",
+          "title": "Example Domain",
+          "scrapeId": "019ea600-608b-71aa-8697-4c520f099d51",
+          "sourceURL": "https://example.com/not-found",
+          "url": "https://example.com/not-found",
+          "statusCode": 404,
+          "error": "Not Found",
+          "contentType": "text/html",
+          "proxyUsed": "basic",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "links": [
+          "https://iana.org/domains/example"
+        ]
+      }
+    },
+    "raw_sample": "{\"success\":true,\"data\":{\"markdown\":\"Example Domain\\n==============\\n\\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\\n\\n[Learn more](https://iana.org/domains/example)\",\"metadata\":{\"viewport\":\"width=device-width, initial-scale=1\",\"language\":\"en\",\"title\":\"Example Domain\",\"scrapeId\":\"019ea600-608b-71aa-8697-4c520f099d51\",\"sourceURL\":\"https://example.com/not-found\",\"url\":\"https://example.com/not-found\",\"statusCode\":404,\"error\":\"Not Found\",\"contentType\":\"text/html\",\"proxyUsed\":\"basic\",\"creditsUsed\":1,\"concurrencyLimited\":false},\"links\":[\"https://iana.org/domains/example\"]}}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

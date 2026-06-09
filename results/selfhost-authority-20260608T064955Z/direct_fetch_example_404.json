@@ -1,0 +1,22 @@
+{
+  "target": {
+    "name": "example_404",
+    "url": "https://example.com/not-found",
+    "category": "404 response",
+    "expected_terms": [],
+    "expected_error": true,
+    "expected_target_status": 404
+  },
+  "result": {
+    "ok": false,
+    "status_code": 404,
+    "elapsed_ms": 349.26,
+    "size_download": 528,
+    "content_type": "text/html",
+    "effective_url": "https://example.com/not-found",
+    "bytes": 528,
+    "sample": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more<",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

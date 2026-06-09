@@ -1,0 +1,23 @@
+{
+  "target": {
+    "name": "example_static",
+    "url": "https://example.com",
+    "category": "simple static page",
+    "expected_terms": [
+      "Example Domain",
+      "Learn more"
+    ]
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 364.11,
+    "size_download": 528,
+    "content_type": "text/html",
+    "effective_url": "https://example.com/",
+    "bytes": 528,
+    "sample": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more<",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

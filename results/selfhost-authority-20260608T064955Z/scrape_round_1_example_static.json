@@ -1,0 +1,53 @@
+{
+  "target": {
+    "name": "example_static",
+    "url": "https://example.com",
+    "category": "simple static page",
+    "expected_terms": [
+      "Example Domain",
+      "Learn more"
+    ]
+  },
+  "round": 1,
+  "payload": {
+    "url": "https://example.com",
+    "formats": [
+      "markdown",
+      "links"
+    ],
+    "onlyMainContent": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 1097.96,
+    "bytes": 590,
+    "json": {
+      "success": true,
+      "data": {
+        "markdown": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)",
+        "metadata": {
+          "title": "Example Domain",
+          "viewport": "width=device-width, initial-scale=1",
+          "language": "en",
+          "scrapeId": "019ea5ff-5cd6-71ec-aad6-db7b63d22f92",
+          "sourceURL": "https://example.com",
+          "url": "https://example.com",
+          "statusCode": 200,
+          "contentType": "text/html",
+          "proxyUsed": "basic",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "links": [
+          "https://iana.org/domains/example"
+        ]
+      }
+    },
+    "raw_sample": "{\"success\":true,\"data\":{\"markdown\":\"Example Domain\\n==============\\n\\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\\n\\n[Learn more](https://iana.org/domains/example)\",\"metadata\":{\"title\":\"Example Domain\",\"viewport\":\"width=device-width, initial-scale=1\",\"language\":\"en\",\"scrapeId\":\"019ea5ff-5cd6-71ec-aad6-db7b63d22f92\",\"sourceURL\":\"https://example.com\",\"url\":\"https://example.com\",\"statusCode\":200,\"contentType\":\"text/html\",\"proxyUsed\":\"basic\",\"creditsUsed\":1,\"concurrencyLimited\":false},\"links\":[\"https://iana.org/domains/example\"]}}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

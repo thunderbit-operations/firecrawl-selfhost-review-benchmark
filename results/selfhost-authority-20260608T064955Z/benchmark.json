@@ -1,0 +1,2197 @@
+{
+  "run_id": "20260608T064955Z",
+  "base_url": "http://localhost:3002",
+  "started_at": "2026-06-08T06:49:55.201606+00:00",
+  "docker": [
+    {
+      "label": "before",
+      "captured_at": "2026-06-08T06:49:57.606810+00:00",
+      "stats": [
+        {
+          "BlockIO": "1.32MB / 0B",
+          "CPUPerc": "4.32%",
+          "Container": "3848aff21c38c191fea8359468160a1d8c432cc9b047d67f355af7b433b0f918",
+          "ID": "3848aff21c38",
+          "MemPerc": "30.87%",
+          "MemUsage": "2.388GiB / 7.737GiB",
+          "Name": "firecrawl-api-1",
+          "NetIO": "17.3MB / 17.1MB",
+          "PIDs": "167"
+        },
+        {
+          "BlockIO": "3.13MB / 28.7kB",
+          "CPUPerc": "0.17%",
+          "Container": "4e56cb00b6adadeb0996a05f65596e96cf21a845ee2f6d76ecc6bc95ccc8e4bb",
+          "ID": "4e56cb00b6ad",
+          "MemPerc": "0.11%",
+          "MemUsage": "8.922MiB / 7.737GiB",
+          "Name": "firecrawl-redis-1",
+          "NetIO": "1.05MB / 778kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "36.8MB / 73.8MB",
+          "CPUPerc": "41.97%",
+          "Container": "a4ec7d2df51099d8a3155022c50b0946bee4d08772b2fbf69571cd7577d80a34",
+          "ID": "a4ec7d2df510",
+          "MemPerc": "1.65%",
+          "MemUsage": "130.7MiB / 7.737GiB",
+          "Name": "firecrawl-rabbitmq-1",
+          "NetIO": "3.82MB / 1.85MB",
+          "PIDs": "32"
+        },
+        {
+          "BlockIO": "5.18MB / 50MB",
+          "CPUPerc": "0.00%",
+          "Container": "f565003be756e5ffd910985c71246c707b9c9e9e861836cfc7586430caee4432",
+          "ID": "f565003be756",
+          "MemPerc": "4.60%",
+          "MemUsage": "188.6MiB / 4GiB",
+          "Name": "firecrawl-playwright-service-1",
+          "NetIO": "32.4MB / 7.81MB",
+          "PIDs": "68"
+        },
+        {
+          "BlockIO": "1.62MB / 32.4MB",
+          "CPUPerc": "2.01%",
+          "Container": "85a86b1233f36b0c5f68121baf3736493d56b98fefdc807ec832ecb6390953c0",
+          "ID": "85a86b1233f3",
+          "MemPerc": "1.95%",
+          "MemUsage": "154.2MiB / 7.737GiB",
+          "Name": "firecrawl-nuq-postgres-1",
+          "NetIO": "11.5MB / 7.51MB",
+          "PIDs": "18"
+        }
+      ],
+      "ps": {
+        "returncode": 0,
+        "elapsed_ms": 203.94,
+        "stdout": "NAME                             IMAGE                                         COMMAND                  SERVICE              CREATED             STATUS                    PORTS\nfirecrawl-api-1                  ghcr.io/firecrawl/firecrawl:latest            \"docker-entrypoint.s…\"   api                  About an hour ago   Up 39 minutes             0.0.0.0:3002->3002/tcp, [::]:3002->3002/tcp, 8080/tcp\nfirecrawl-nuq-postgres-1         ghcr.io/firecrawl/nuq-postgres:latest         \"docker-entrypoint.s…\"   nuq-postgres         About an hour ago   Up 39 minutes             5432/tcp\nfirecrawl-playwright-service-1   ghcr.io/firecrawl/playwright-service:latest   \"docker-entrypoint.s…\"   playwright-service   About an hour ago   Up 39 minutes             \nfirecrawl-rabbitmq-1             rabbitmq:3-management                         \"docker-entrypoint.s…\"   rabbitmq             About an hour ago   Up 39 minutes (healthy)   4369/tcp, 5671-5672/tcp, 15671-15672/tcp, 15691-15692/tcp, 25672/tcp\nfirecrawl-redis-1                redis:alpine                                  \"docker-entrypoint.s…\"   redis                About an hour ago   Up 40 minutes             6379/tcp",
+        "stderr": "time=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SUPABASE_SERVICE_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SEARXNG_CATEGORIES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"MODEL_EMBEDDING_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SUPABASE_ANON_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"AUTUMN_SECRET_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SEARXNG_ENGINES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"MODEL_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SLACK_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SEARXNG_ENDPOINT\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SUPABASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SELF_HOSTED_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"OPENAI_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"OLLAMA_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"TEST_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"OPENAI_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"BLOCK_MEDIA\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SUPABASE_ANON_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SELF_HOSTED_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SEARXNG_ENDPOINT\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"OPENAI_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"OLLAMA_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"MODEL_EMBEDDING_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"AUTUMN_SECRET_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SEARXNG_ENGINES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"TEST_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"MODEL_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SLACK_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"OPENAI_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SUPABASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SUPABASE_SERVICE_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:49:57+08:00\" level=warning msg=\"The \\\"SEARXNG_CATEGORIES\\\" variable is not set. Defaulting to a blank string.\""
+      }
+    },
+    {
+      "label": "after_repeated_scrape",
+      "captured_at": "2026-06-08T06:51:15.580565+00:00",
+      "stats": [
+        {
+          "BlockIO": "1.45MB / 0B",
+          "CPUPerc": "1.79%",
+          "Container": "3848aff21c38c191fea8359468160a1d8c432cc9b047d67f355af7b433b0f918",
+          "ID": "3848aff21c38",
+          "MemPerc": "30.97%",
+          "MemUsage": "2.396GiB / 7.737GiB",
+          "Name": "firecrawl-api-1",
+          "NetIO": "22.8MB / 17.9MB",
+          "PIDs": "168"
+        },
+        {
+          "BlockIO": "3.13MB / 28.7kB",
+          "CPUPerc": "0.12%",
+          "Container": "4e56cb00b6adadeb0996a05f65596e96cf21a845ee2f6d76ecc6bc95ccc8e4bb",
+          "ID": "4e56cb00b6ad",
+          "MemPerc": "0.11%",
+          "MemUsage": "8.922MiB / 7.737GiB",
+          "Name": "firecrawl-redis-1",
+          "NetIO": "1.11MB / 797kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "36.8MB / 76.8MB",
+          "CPUPerc": "13.11%",
+          "Container": "a4ec7d2df51099d8a3155022c50b0946bee4d08772b2fbf69571cd7577d80a34",
+          "ID": "a4ec7d2df510",
+          "MemPerc": "1.65%",
+          "MemUsage": "130.9MiB / 7.737GiB",
+          "Name": "firecrawl-rabbitmq-1",
+          "NetIO": "3.96MB / 1.93MB",
+          "PIDs": "32"
+        },
+        {
+          "BlockIO": "5.18MB / 76.3MB",
+          "CPUPerc": "0.12%",
+          "Container": "f565003be756e5ffd910985c71246c707b9c9e9e861836cfc7586430caee4432",
+          "ID": "f565003be756",
+          "MemPerc": "5.24%",
+          "MemUsage": "214.8MiB / 4GiB",
+          "Name": "firecrawl-playwright-service-1",
+          "NetIO": "61.9MB / 13.5MB",
+          "PIDs": "70"
+        },
+        {
+          "BlockIO": "1.62MB / 33.4MB",
+          "CPUPerc": "4.41%",
+          "Container": "85a86b1233f36b0c5f68121baf3736493d56b98fefdc807ec832ecb6390953c0",
+          "ID": "85a86b1233f3",
+          "MemPerc": "1.91%",
+          "MemUsage": "151.3MiB / 7.737GiB",
+          "Name": "firecrawl-nuq-postgres-1",
+          "NetIO": "11.9MB / 7.77MB",
+          "PIDs": "18"
+        }
+      ],
+      "ps": {
+        "returncode": 0,
+        "elapsed_ms": 147.39,
+        "stdout": "NAME                             IMAGE                                         COMMAND                  SERVICE              CREATED             STATUS                    PORTS\nfirecrawl-api-1                  ghcr.io/firecrawl/firecrawl:latest            \"docker-entrypoint.s…\"   api                  About an hour ago   Up 41 minutes             0.0.0.0:3002->3002/tcp, [::]:3002->3002/tcp, 8080/tcp\nfirecrawl-nuq-postgres-1         ghcr.io/firecrawl/nuq-postgres:latest         \"docker-entrypoint.s…\"   nuq-postgres         About an hour ago   Up 41 minutes             5432/tcp\nfirecrawl-playwright-service-1   ghcr.io/firecrawl/playwright-service:latest   \"docker-entrypoint.s…\"   playwright-service   About an hour ago   Up 41 minutes             \nfirecrawl-rabbitmq-1             rabbitmq:3-management                         \"docker-entrypoint.s…\"   rabbitmq             About an hour ago   Up 41 minutes (healthy)   4369/tcp, 5671-5672/tcp, 15671-15672/tcp, 15691-15692/tcp, 25672/tcp\nfirecrawl-redis-1                redis:alpine                                  \"docker-entrypoint.s…\"   redis                About an hour ago   Up 41 minutes             6379/tcp",
+        "stderr": "time=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SEARXNG_ENGINES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"AUTUMN_SECRET_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SLACK_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SUPABASE_SERVICE_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"MODEL_EMBEDDING_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SUPABASE_ANON_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SUPABASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SEARXNG_ENDPOINT\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"OPENAI_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"MODEL_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SELF_HOSTED_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SEARXNG_CATEGORIES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"OPENAI_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"OLLAMA_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"TEST_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"BLOCK_MEDIA\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SELF_HOSTED_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SEARXNG_ENGINES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SEARXNG_CATEGORIES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"OPENAI_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SLACK_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SUPABASE_SERVICE_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"OLLAMA_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SUPABASE_ANON_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"MODEL_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"AUTUMN_SECRET_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SEARXNG_ENDPOINT\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"OPENAI_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"SUPABASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"MODEL_EMBEDDING_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"TEST_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:51:15+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\""
+      }
+    },
+    {
+      "label": "after_all_tests",
+      "captured_at": "2026-06-08T06:52:23.253333+00:00",
+      "stats": [
+        {
+          "BlockIO": "2.08MB / 0B",
+          "CPUPerc": "2.42%",
+          "Container": "3848aff21c38c191fea8359468160a1d8c432cc9b047d67f355af7b433b0f918",
+          "ID": "3848aff21c38",
+          "MemPerc": "31.62%",
+          "MemUsage": "2.447GiB / 7.737GiB",
+          "Name": "firecrawl-api-1",
+          "NetIO": "25MB / 19.6MB",
+          "PIDs": "168"
+        },
+        {
+          "BlockIO": "3.13MB / 28.7kB",
+          "CPUPerc": "0.23%",
+          "Container": "4e56cb00b6adadeb0996a05f65596e96cf21a845ee2f6d76ecc6bc95ccc8e4bb",
+          "ID": "4e56cb00b6ad",
+          "MemPerc": "0.11%",
+          "MemUsage": "8.914MiB / 7.737GiB",
+          "Name": "firecrawl-redis-1",
+          "NetIO": "1.31MB / 967kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "36.8MB / 79.5MB",
+          "CPUPerc": "0.69%",
+          "Container": "a4ec7d2df51099d8a3155022c50b0946bee4d08772b2fbf69571cd7577d80a34",
+          "ID": "a4ec7d2df510",
+          "MemPerc": "1.66%",
+          "MemUsage": "131.4MiB / 7.737GiB",
+          "Name": "firecrawl-rabbitmq-1",
+          "NetIO": "4.11MB / 2.02MB",
+          "PIDs": "32"
+        },
+        {
+          "BlockIO": "5.18MB / 76.6MB",
+          "CPUPerc": "0.17%",
+          "Container": "f565003be756e5ffd910985c71246c707b9c9e9e861836cfc7586430caee4432",
+          "ID": "f565003be756",
+          "MemPerc": "4.82%",
+          "MemUsage": "197.4MiB / 4GiB",
+          "Name": "firecrawl-playwright-service-1",
+          "NetIO": "66.4MB / 14.4MB",
+          "PIDs": "70"
+        },
+        {
+          "BlockIO": "1.64MB / 35.2MB",
+          "CPUPerc": "2.06%",
+          "Container": "85a86b1233f36b0c5f68121baf3736493d56b98fefdc807ec832ecb6390953c0",
+          "ID": "85a86b1233f3",
+          "MemPerc": "2.37%",
+          "MemUsage": "187.9MiB / 7.737GiB",
+          "Name": "firecrawl-nuq-postgres-1",
+          "NetIO": "12.6MB / 9.06MB",
+          "PIDs": "22"
+        }
+      ],
+      "ps": {
+        "returncode": 0,
+        "elapsed_ms": 156.55,
+        "stdout": "NAME                             IMAGE                                         COMMAND                  SERVICE              CREATED             STATUS                    PORTS\nfirecrawl-api-1                  ghcr.io/firecrawl/firecrawl:latest            \"docker-entrypoint.s…\"   api                  About an hour ago   Up 42 minutes             0.0.0.0:3002->3002/tcp, [::]:3002->3002/tcp, 8080/tcp\nfirecrawl-nuq-postgres-1         ghcr.io/firecrawl/nuq-postgres:latest         \"docker-entrypoint.s…\"   nuq-postgres         About an hour ago   Up 42 minutes             5432/tcp\nfirecrawl-playwright-service-1   ghcr.io/firecrawl/playwright-service:latest   \"docker-entrypoint.s…\"   playwright-service   About an hour ago   Up 42 minutes             \nfirecrawl-rabbitmq-1             rabbitmq:3-management                         \"docker-entrypoint.s…\"   rabbitmq             About an hour ago   Up 42 minutes (healthy)   4369/tcp, 5671-5672/tcp, 15671-15672/tcp, 15691-15692/tcp, 25672/tcp\nfirecrawl-redis-1                redis:alpine                                  \"docker-entrypoint.s…\"   redis                About an hour ago   Up 42 minutes             6379/tcp",
+        "stderr": "time=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SUPABASE_SERVICE_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SEARXNG_ENGINES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"OPENAI_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SEARXNG_CATEGORIES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"MODEL_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"TEST_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SEARXNG_ENDPOINT\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"MODEL_EMBEDDING_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"AUTUMN_SECRET_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"OPENAI_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"OLLAMA_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SLACK_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SUPABASE_ANON_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SUPABASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SELF_HOSTED_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"BLOCK_MEDIA\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"MODEL_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"MODEL_EMBEDDING_NAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"OLLAMA_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SUPABASE_ANON_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"OPENAI_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SUPABASE_SERVICE_TOKEN\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SEARXNG_ENDPOINT\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SLACK_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"TEST_API_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_USERNAME\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"OPENAI_BASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SUPABASE_URL\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_PASSWORD\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SEARXNG_CATEGORIES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"PROXY_SERVER\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SEARXNG_ENGINES\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"AUTUMN_SECRET_KEY\\\" variable is not set. Defaulting to a blank string.\"\ntime=\"2026-06-08T14:52:23+08:00\" level=warning msg=\"The \\\"SELF_HOSTED_WEBHOOK_URL\\\" variable is not set. Defaulting to a blank string.\""
+      }
+    }
+  ],
+  "direct_fetch": [
+    {
+      "target": {
+        "name": "example_static",
+        "url": "https://example.com",
+        "category": "simple static page",
+        "expected_terms": [
+          "Example Domain",
+          "Learn more"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 364.11,
+        "size_download": 528,
+        "content_type": "text/html",
+        "effective_url": "https://example.com/",
+        "bytes": 528,
+        "sample": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more<",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "iana_example_domains",
+        "url": "https://www.iana.org/help/example-domains",
+        "category": "stable reference page",
+        "expected_terms": [
+          "Example Domains",
+          "documentation"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 634.62,
+        "size_download": 4744,
+        "content_type": "text/html;",
+        "effective_url": "charset=UTF-8 https://www.iana.org/help/example-domains",
+        "bytes": 4744,
+        "sample": "\n\n<!doctype html>\n<html>\n<head>\n\t<title>Example Domains</title>\n\n\t<meta charset=\"utf-8\" />\n\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\t\n    <link rel=\"stylesheet\" href=\"/static/_css/2025.01/iana_website.css\"/>\n    <link rel=\"shortcut icon\" type=\"image/ico\" href=\"/static/_img/bookmark_icon.ico\"/>\n    <script type=\"text/javascript\" src=\"/static/_js/jquery.js\"></script>\n    <script type=\"text/javascr",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "firecrawl_test_site",
+        "url": "https://firecrawl-test-site.vercel.app",
+        "category": "Firecrawl-maintained test site",
+        "expected_terms": [
+          "Firecrawl Test Site",
+          "stable",
+          "scraping"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 619.78,
+        "size_download": 8128,
+        "content_type": "text/html;",
+        "effective_url": "charset=utf-8 https://firecrawl-test-site.vercel.app/",
+        "bytes": 8128,
+        "sample": "<!DOCTYPE html><html lang=\"en\"> <head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><link rel=\"icon\" href=\"/favicon.png\"><link rel=\"sitemap\" href=\"/sitemap-index.xml\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"Firecrawl Test Website\" href=\"https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/rss.xml\"><meta name=\"generator\" content=\"Astro v5.16.0\"><link rel=\"preload\" href=\"/fonts/atkinson-regular.woff\" as=\"font\" type=\"font/woff\" cross",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "quotes_static",
+        "url": "https://quotes.toscrape.com/",
+        "category": "static scraping practice site",
+        "expected_terms": [
+          "Quotes to Scrape",
+          "Goodreads"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 755.66,
+        "size_download": 11064,
+        "content_type": "text/html;",
+        "effective_url": "charset=utf-8 https://quotes.toscrape.com/",
+        "bytes": 11064,
+        "sample": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<title>Quotes to Scrape</title>\n    <link rel=\"stylesheet\" href=\"/static/bootstrap.min.css\">\n    <link rel=\"stylesheet\" href=\"/static/main.css\">\n    \n    \n</head>\n<body>\n    <div class=\"container\">\n        <div class=\"row header-box\">\n            <div class=\"col-md-8\">\n                <h1>\n                    <a href=\"/\" style=\"text-decoration: none\">Quotes to Scrape</a>\n                </h1>\n            </div>\n            <div cla",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "quotes_js",
+        "url": "https://quotes.toscrape.com/js/",
+        "category": "JavaScript-rendered practice site",
+        "expected_terms": [
+          "Quotes to Scrape",
+          "Goodreads"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 649.13,
+        "size_download": 5808,
+        "content_type": "text/html;",
+        "effective_url": "charset=utf-8 https://quotes.toscrape.com/js/",
+        "bytes": 5808,
+        "sample": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<title>Quotes to Scrape</title>\n    <link rel=\"stylesheet\" href=\"/static/bootstrap.min.css\">\n    <link rel=\"stylesheet\" href=\"/static/main.css\">\n    \n    \n</head>\n<body>\n    <div class=\"container\">\n        <div class=\"row header-box\">\n            <div class=\"col-md-8\">\n                <h1>\n                    <a href=\"/\" style=\"text-decoration: none\">Quotes to Scrape</a>\n                </h1>\n            </div>\n            <div cla",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "books_home",
+        "url": "https://books.toscrape.com/",
+        "category": "ecommerce-style listing page",
+        "expected_terms": [
+          "Books to Scrape",
+          "A Light in the Attic"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 1035.36,
+        "size_download": 51294,
+        "content_type": "text/html",
+        "effective_url": "https://books.toscrape.com/",
+        "bytes": 51294,
+        "sample": "<!DOCTYPE html>\n<!--[if lt IE 7]>      <html lang=\"en-us\" class=\"no-js lt-ie9 lt-ie8 lt-ie7\"> <![endif]-->\n<!--[if IE 7]>         <html lang=\"en-us\" class=\"no-js lt-ie9 lt-ie8\"> <![endif]-->\n<!--[if IE 8]>         <html lang=\"en-us\" class=\"no-js lt-ie9\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html lang=\"en-us\" class=\"no-js\"> <!--<![endif]-->\n    <head>\n        <title>\n    All products | Books to Scrape - Sandbox\n</title>\n\n        <meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\" /",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "books_product",
+        "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+        "category": "ecommerce product page",
+        "expected_terms": [
+          "A Light in the Attic",
+          "Product Description"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 627.09,
+        "size_download": 9279,
+        "content_type": "text/html",
+        "effective_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+        "bytes": 9279,
+        "sample": "\n\n<!DOCTYPE html>\n<!--[if lt IE 7]>      <html lang=\"en-us\" class=\"no-js lt-ie9 lt-ie8 lt-ie7\"> <![endif]-->\n<!--[if IE 7]>         <html lang=\"en-us\" class=\"no-js lt-ie9 lt-ie8\"> <![endif]-->\n<!--[if IE 8]>         <html lang=\"en-us\" class=\"no-js lt-ie9\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html lang=\"en-us\" class=\"no-js\"> <!--<![endif]-->\n    <head>\n        <title>\n    A Light in the Attic | Books to Scrape - Sandbox\n</title>\n\n        <meta http-equiv=\"content-type\" content=\"text/html; charse",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "firecrawl_docs",
+        "url": "https://docs.firecrawl.dev",
+        "category": "documentation site",
+        "expected_terms": [
+          "Firecrawl",
+          "Documentation",
+          "API"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 1612.46,
+        "size_download": 1385833,
+        "content_type": "text/html;",
+        "effective_url": "charset=utf-8 https://docs.firecrawl.dev/introduction",
+        "bytes": 1385833,
+        "sample": "<!DOCTYPE html><html lang=\"en\" class=\"inter_1d81deff-module__CYM0aG__variable jetbrains_mono_e9ee6d28-module__lbFCHq__variable dark\" data-banner-state=\"visible\" data-assistant-state=\"closed\" data-page-mode=\"none\" data-current-path=\"/\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\"/><link rel=\"preload\" as=\"image\" href=\"https://mintcdn.com/firecrawl/iilnMwCX-8eR1yOO/logo/logo.png?fit=max&amp;auto=format&amp;n=iilnMwCX-8eR1yOO&am",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "firecrawl_llms_txt",
+        "url": "https://docs.firecrawl.dev/llms.txt",
+        "category": "plain text docs manifest",
+        "expected_terms": [
+          "Firecrawl",
+          "docs"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 875.29,
+        "size_download": 21652,
+        "content_type": "text/plain;",
+        "effective_url": "charset=utf-8 https://docs.firecrawl.dev/llms.txt",
+        "bytes": 21652,
+        "sample": "# Firecrawl Docs\n\n## Docs\n\n- [FIRE-1 Agent (Beta)](https://docs.firecrawl.dev/agents/fire-1-extract.md): FIRE-1 is an AI agent that enables intelligent navigation and interaction with web pages\n- [Build with AI](https://docs.firecrawl.dev/ai-onboarding.md): Everything you need to onboard your AI agent to Firecrawl.\n- [Agent Auth (WorkOS ID-JAG)](https://docs.firecrawl.dev/ai-onboarding/agent-auth.md): Register a Firecrawl API key via WorkOS ID-JAG agent auth. Discovery and links to auth.md.\n- [A",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "dummy_pdf",
+        "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+        "category": "PDF file",
+        "expected_terms": [
+          "dummy",
+          "PDF"
+        ]
+      },
+      "result": {
+        "ok": true,
+        "status_code": 200,
+        "elapsed_ms": 514.53,
+        "size_download": 13264,
+        "content_type": "application/pdf;",
+        "effective_url": "qs=0.001 https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+        "bytes": 13264,
+        "sample": "%PDF-1.4\n%äüöß\n2 0 obj\n<</Length 3 0 R/Filter/FlateDecode>>\nstream\nx�=��\n\u00021\fE����v\u0011���0\b\u000e�~��\u000f�\u0000\u0017���߷��d�{r\u0012\"X�\r��²�G\n�\u0019�\r�\u001d^�Y��AS!��0X�r�bVhl�\u001d��8��\u000f(O�vN�3J�$o�z\f\u001c6\u0010��Сw���$ɝj�O��Q��N�f��\u0001˒(\n\nendstream\nendobj\n\n3 0 obj\n134\nendobj\n\n5 0 obj\n<</Length 6 0 R/Filter/FlateDecode/Length1 23164>>\nstream\nx��|y|[Օ���=-v�Ȼ�E�Q�*^��q\u0016\u0013��BR7�\u0013;�\u000e��,+��m)�\u0014\u0013�&a+`��ai)L1��m#�\u0001�\u0004\u001a\u0003e��P�a��N\u0019�k�����t(eZb����y#�ig~�>�_��w�=�l��s�}O�\u0015\u001c\u000ey(�\u000e�BN��˿$13��������\u0005�?ܞ�\u0014�i\"Ӛ��=�_x���#��#2�t�����J��.Q",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    },
+    {
+      "target": {
+        "name": "example_404",
+        "url": "https://example.com/not-found",
+        "category": "404 response",
+        "expected_terms": [],
+        "expected_error": true,
+        "expected_target_status": 404
+      },
+      "result": {
+        "ok": false,
+        "status_code": 404,
+        "elapsed_ms": 349.26,
+        "size_download": 528,
+        "content_type": "text/html",
+        "effective_url": "https://example.com/not-found",
+        "bytes": 528,
+        "sample": "<!doctype html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more<",
+        "curl_returncode": 0,
+        "curl_stderr": ""
+      }
+    }
+  ],
+  "scrape_runs": [
+    {
+      "name": "example_static",
+      "round": 1,
+      "category": "simple static page",
+      "url": "https://example.com",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1097.96,
+      "markdown_chars": 180,
+      "links_count": 1,
+      "title": "Example Domain",
+      "source_url": "https://example.com",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Example Domain",
+        "Learn more"
+      ],
+      "term_hits": [
+        "Example Domain",
+        "Learn more"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)"
+    },
+    {
+      "name": "iana_example_domains",
+      "round": 1,
+      "category": "stable reference page",
+      "url": "https://www.iana.org/help/example-domains",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 2238.17,
+      "markdown_chars": 930,
+      "links_count": 3,
+      "title": "Example Domains",
+      "source_url": "https://www.iana.org/help/example-domains",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Example Domains",
+        "documentation"
+      ],
+      "term_hits": [
+        "Example Domains",
+        "documentation"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Example Domains\n===============\n\nAs described in [RFC 2606](https://www.iana.org/go/rfc2606)\n and [RFC 6761](https://www.iana.org/go/rfc6761)\n, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in doc"
+    },
+    {
+      "name": "firecrawl_test_site",
+      "round": 1,
+      "category": "Firecrawl-maintained test site",
+      "url": "https://firecrawl-test-site.vercel.app",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1622.99,
+      "markdown_chars": 1125,
+      "links_count": 3,
+      "title": "Firecrawl Test Website",
+      "source_url": "https://firecrawl-test-site.vercel.app",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl Test Site",
+        "stable",
+        "scraping"
+      ],
+      "term_hits": [
+        "Firecrawl Test Site",
+        "stable",
+        "scraping"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Firecrawl Test Site\n===================\n\nWelcome to the [Firecrawl](https://firecrawl.dev/)\n test website. This site is designed to provide a stable, deterministic environment for testing web scraping and crawling functionality.\n\n[Firecrawl](https://firecrawl.dev/)\n is a powerful open-source API tha"
+    },
+    {
+      "name": "quotes_static",
+      "round": 1,
+      "category": "static scraping practice site",
+      "url": "https://quotes.toscrape.com/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 1931.2,
+      "markdown_chars": 4318,
+      "links_count": 46,
+      "title": "Quotes to Scrape",
+      "source_url": "https://quotes.toscrape.com/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Quotes to Scrape",
+        "Goodreads"
+      ],
+      "term_hits": [
+        "Quotes to Scrape"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein [(about)](https://qu"
+    },
+    {
+      "name": "quotes_js",
+      "round": 1,
+      "category": "JavaScript-rendered practice site",
+      "url": "https://quotes.toscrape.com/js/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 2158.51,
+      "markdown_chars": 1574,
+      "links_count": 2,
+      "title": "Quotes to Scrape",
+      "source_url": "https://quotes.toscrape.com/js/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Quotes to Scrape",
+        "Goodreads"
+      ],
+      "term_hits": [
+        "Quotes to Scrape"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”by Albert Einstein\n\nTags: change deep-th"
+    },
+    {
+      "name": "books_home",
+      "round": 1,
+      "category": "ecommerce-style listing page",
+      "url": "https://books.toscrape.com/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 2392.65,
+      "markdown_chars": 9222,
+      "links_count": 22,
+      "title": "\n    All products | Books to Scrape - Sandbox\n",
+      "source_url": "https://books.toscrape.com/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Books to Scrape",
+        "A Light in the Attic"
+      ],
+      "term_hits": [
+        "A Light in the Attic"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "*   [Home](https://books.toscrape.com/index.html)\n    \n*   All products\n\nAll products\n============\n\n**1000** results - showing **1** to **20**.\n\n**Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.\n\n1.  [![A Light in "
+    },
+    {
+      "name": "books_product",
+      "round": 1,
+      "category": "ecommerce product page",
+      "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1696.97,
+      "markdown_chars": 1913,
+      "links_count": 3,
+      "title": "\n    A Light in the Attic | Books to Scrape - Sandbox\n",
+      "source_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "A Light in the Attic",
+        "Product Description"
+      ],
+      "term_hits": [
+        "A Light in the Attic",
+        "Product Description"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "*   [Home](https://books.toscrape.com/index.html)\n    \n*   [Books](https://books.toscrape.com/catalogue/category/books_1/index.html)\n    \n*   [Poetry](https://books.toscrape.com/catalogue/category/books/poetry_23/index.html)\n    \n*   A Light in the Attic\n\n![A Light in the Attic](https://books.toscra"
+    },
+    {
+      "name": "firecrawl_docs",
+      "round": 1,
+      "category": "documentation site",
+      "url": "https://docs.firecrawl.dev",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 5059.46,
+      "markdown_chars": 9591,
+      "links_count": 29,
+      "title": "Introduction | Firecrawl",
+      "source_url": "https://docs.firecrawl.dev",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl",
+        "Documentation",
+        "API"
+      ],
+      "term_hits": [
+        "Firecrawl",
+        "Documentation",
+        "API"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "> Documentation Index\n> -------------------\n> \n> Fetch the complete documentation index at: [/llms.txt](https://docs.firecrawl.dev/llms.txt)\n> \n> Use this file to discover all available pages before exploring further.\n\n[Skip to main content](https://docs.firecrawl.dev/#content-area)\n\n**For AI agents"
+    },
+    {
+      "name": "firecrawl_llms_txt",
+      "round": 1,
+      "category": "plain text docs manifest",
+      "url": "https://docs.firecrawl.dev/llms.txt",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1043.83,
+      "markdown_chars": 21898,
+      "links_count": 0,
+      "title": null,
+      "source_url": "https://docs.firecrawl.dev/llms.txt",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl",
+        "docs"
+      ],
+      "term_hits": [
+        "Firecrawl",
+        "docs"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "\\# Firecrawl Docs ## Docs - \\[FIRE-1 Agent (Beta)\\](https://docs.firecrawl.dev/agents/fire-1-extract.md): FIRE-1 is an AI agent that enables intelligent navigation and interaction with web pages - \\[Build with AI\\](https://docs.firecrawl.dev/ai-onboarding.md): Everything you need to onboard your AI "
+    },
+    {
+      "name": "example_static",
+      "round": 2,
+      "category": "simple static page",
+      "url": "https://example.com",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 732.26,
+      "markdown_chars": 180,
+      "links_count": 1,
+      "title": "Example Domain",
+      "source_url": "https://example.com",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Example Domain",
+        "Learn more"
+      ],
+      "term_hits": [
+        "Example Domain",
+        "Learn more"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)"
+    },
+    {
+      "name": "iana_example_domains",
+      "round": 2,
+      "category": "stable reference page",
+      "url": "https://www.iana.org/help/example-domains",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 2330.98,
+      "markdown_chars": 930,
+      "links_count": 3,
+      "title": "Example Domains",
+      "source_url": "https://www.iana.org/help/example-domains",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Example Domains",
+        "documentation"
+      ],
+      "term_hits": [
+        "Example Domains",
+        "documentation"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Example Domains\n===============\n\nAs described in [RFC 2606](https://www.iana.org/go/rfc2606)\n and [RFC 6761](https://www.iana.org/go/rfc6761)\n, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in doc"
+    },
+    {
+      "name": "firecrawl_test_site",
+      "round": 2,
+      "category": "Firecrawl-maintained test site",
+      "url": "https://firecrawl-test-site.vercel.app",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1109.41,
+      "markdown_chars": 1125,
+      "links_count": 3,
+      "title": "Firecrawl Test Website",
+      "source_url": "https://firecrawl-test-site.vercel.app",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl Test Site",
+        "stable",
+        "scraping"
+      ],
+      "term_hits": [
+        "Firecrawl Test Site",
+        "stable",
+        "scraping"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Firecrawl Test Site\n===================\n\nWelcome to the [Firecrawl](https://firecrawl.dev/)\n test website. This site is designed to provide a stable, deterministic environment for testing web scraping and crawling functionality.\n\n[Firecrawl](https://firecrawl.dev/)\n is a powerful open-source API tha"
+    },
+    {
+      "name": "quotes_static",
+      "round": 2,
+      "category": "static scraping practice site",
+      "url": "https://quotes.toscrape.com/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 2098.2,
+      "markdown_chars": 4318,
+      "links_count": 46,
+      "title": "Quotes to Scrape",
+      "source_url": "https://quotes.toscrape.com/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Quotes to Scrape",
+        "Goodreads"
+      ],
+      "term_hits": [
+        "Quotes to Scrape"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein [(about)](https://qu"
+    },
+    {
+      "name": "quotes_js",
+      "round": 2,
+      "category": "JavaScript-rendered practice site",
+      "url": "https://quotes.toscrape.com/js/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 2203.14,
+      "markdown_chars": 1574,
+      "links_count": 2,
+      "title": "Quotes to Scrape",
+      "source_url": "https://quotes.toscrape.com/js/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Quotes to Scrape",
+        "Goodreads"
+      ],
+      "term_hits": [
+        "Quotes to Scrape"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”by Albert Einstein\n\nTags: change deep-th"
+    },
+    {
+      "name": "books_home",
+      "round": 2,
+      "category": "ecommerce-style listing page",
+      "url": "https://books.toscrape.com/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 1497.15,
+      "markdown_chars": 9222,
+      "links_count": 22,
+      "title": "\n    All products | Books to Scrape - Sandbox\n",
+      "source_url": "https://books.toscrape.com/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Books to Scrape",
+        "A Light in the Attic"
+      ],
+      "term_hits": [
+        "A Light in the Attic"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "*   [Home](https://books.toscrape.com/index.html)\n    \n*   All products\n\nAll products\n============\n\n**1000** results - showing **1** to **20**.\n\n**Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.\n\n1.  [![A Light in "
+    },
+    {
+      "name": "books_product",
+      "round": 2,
+      "category": "ecommerce product page",
+      "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1870.96,
+      "markdown_chars": 1913,
+      "links_count": 3,
+      "title": "\n    A Light in the Attic | Books to Scrape - Sandbox\n",
+      "source_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "A Light in the Attic",
+        "Product Description"
+      ],
+      "term_hits": [
+        "A Light in the Attic",
+        "Product Description"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "*   [Home](https://books.toscrape.com/index.html)\n    \n*   [Books](https://books.toscrape.com/catalogue/category/books_1/index.html)\n    \n*   [Poetry](https://books.toscrape.com/catalogue/category/books/poetry_23/index.html)\n    \n*   A Light in the Attic\n\n![A Light in the Attic](https://books.toscra"
+    },
+    {
+      "name": "firecrawl_docs",
+      "round": 2,
+      "category": "documentation site",
+      "url": "https://docs.firecrawl.dev",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 6011.86,
+      "markdown_chars": 9591,
+      "links_count": 29,
+      "title": "Introduction | Firecrawl",
+      "source_url": "https://docs.firecrawl.dev",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl",
+        "Documentation",
+        "API"
+      ],
+      "term_hits": [
+        "Firecrawl",
+        "Documentation",
+        "API"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "> Documentation Index\n> -------------------\n> \n> Fetch the complete documentation index at: [/llms.txt](https://docs.firecrawl.dev/llms.txt)\n> \n> Use this file to discover all available pages before exploring further.\n\n[Skip to main content](https://docs.firecrawl.dev/#content-area)\n\n**For AI agents"
+    },
+    {
+      "name": "firecrawl_llms_txt",
+      "round": 2,
+      "category": "plain text docs manifest",
+      "url": "https://docs.firecrawl.dev/llms.txt",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1231.54,
+      "markdown_chars": 21898,
+      "links_count": 0,
+      "title": null,
+      "source_url": "https://docs.firecrawl.dev/llms.txt",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl",
+        "docs"
+      ],
+      "term_hits": [
+        "Firecrawl",
+        "docs"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "\\# Firecrawl Docs ## Docs - \\[FIRE-1 Agent (Beta)\\](https://docs.firecrawl.dev/agents/fire-1-extract.md): FIRE-1 is an AI agent that enables intelligent navigation and interaction with web pages - \\[Build with AI\\](https://docs.firecrawl.dev/ai-onboarding.md): Everything you need to onboard your AI "
+    },
+    {
+      "name": "example_static",
+      "round": 3,
+      "category": "simple static page",
+      "url": "https://example.com",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 751.94,
+      "markdown_chars": 180,
+      "links_count": 1,
+      "title": "Example Domain",
+      "source_url": "https://example.com",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Example Domain",
+        "Learn more"
+      ],
+      "term_hits": [
+        "Example Domain",
+        "Learn more"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)"
+    },
+    {
+      "name": "iana_example_domains",
+      "round": 3,
+      "category": "stable reference page",
+      "url": "https://www.iana.org/help/example-domains",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 2603.33,
+      "markdown_chars": 930,
+      "links_count": 3,
+      "title": "Example Domains",
+      "source_url": "https://www.iana.org/help/example-domains",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Example Domains",
+        "documentation"
+      ],
+      "term_hits": [
+        "Example Domains",
+        "documentation"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Example Domains\n===============\n\nAs described in [RFC 2606](https://www.iana.org/go/rfc2606)\n and [RFC 6761](https://www.iana.org/go/rfc6761)\n, a number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative examples in doc"
+    },
+    {
+      "name": "firecrawl_test_site",
+      "round": 3,
+      "category": "Firecrawl-maintained test site",
+      "url": "https://firecrawl-test-site.vercel.app",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1136.62,
+      "markdown_chars": 1125,
+      "links_count": 3,
+      "title": "Firecrawl Test Website",
+      "source_url": "https://firecrawl-test-site.vercel.app",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl Test Site",
+        "stable",
+        "scraping"
+      ],
+      "term_hits": [
+        "Firecrawl Test Site",
+        "stable",
+        "scraping"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Firecrawl Test Site\n===================\n\nWelcome to the [Firecrawl](https://firecrawl.dev/)\n test website. This site is designed to provide a stable, deterministic environment for testing web scraping and crawling functionality.\n\n[Firecrawl](https://firecrawl.dev/)\n is a powerful open-source API tha"
+    },
+    {
+      "name": "quotes_static",
+      "round": 3,
+      "category": "static scraping practice site",
+      "url": "https://quotes.toscrape.com/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 1459.29,
+      "markdown_chars": 4318,
+      "links_count": 46,
+      "title": "Quotes to Scrape",
+      "source_url": "https://quotes.toscrape.com/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Quotes to Scrape",
+        "Goodreads"
+      ],
+      "term_hits": [
+        "Quotes to Scrape"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein [(about)](https://qu"
+    },
+    {
+      "name": "quotes_js",
+      "round": 3,
+      "category": "JavaScript-rendered practice site",
+      "url": "https://quotes.toscrape.com/js/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 2042.65,
+      "markdown_chars": 1574,
+      "links_count": 2,
+      "title": "Quotes to Scrape",
+      "source_url": "https://quotes.toscrape.com/js/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Quotes to Scrape",
+        "Goodreads"
+      ],
+      "term_hits": [
+        "Quotes to Scrape"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”by Albert Einstein\n\nTags: change deep-th"
+    },
+    {
+      "name": "books_home",
+      "round": 3,
+      "category": "ecommerce-style listing page",
+      "url": "https://books.toscrape.com/",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": false,
+      "elapsed_ms": 1449.29,
+      "markdown_chars": 9222,
+      "links_count": 22,
+      "title": "\n    All products | Books to Scrape - Sandbox\n",
+      "source_url": "https://books.toscrape.com/",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Books to Scrape",
+        "A Light in the Attic"
+      ],
+      "term_hits": [
+        "A Light in the Attic"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "*   [Home](https://books.toscrape.com/index.html)\n    \n*   All products\n\nAll products\n============\n\n**1000** results - showing **1** to **20**.\n\n**Warning!** This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.\n\n1.  [![A Light in "
+    },
+    {
+      "name": "books_product",
+      "round": 3,
+      "category": "ecommerce product page",
+      "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 1439.78,
+      "markdown_chars": 1913,
+      "links_count": 3,
+      "title": "\n    A Light in the Attic | Books to Scrape - Sandbox\n",
+      "source_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "A Light in the Attic",
+        "Product Description"
+      ],
+      "term_hits": [
+        "A Light in the Attic",
+        "Product Description"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "*   [Home](https://books.toscrape.com/index.html)\n    \n*   [Books](https://books.toscrape.com/catalogue/category/books_1/index.html)\n    \n*   [Poetry](https://books.toscrape.com/catalogue/category/books/poetry_23/index.html)\n    \n*   A Light in the Attic\n\n![A Light in the Attic](https://books.toscra"
+    },
+    {
+      "name": "firecrawl_docs",
+      "round": 3,
+      "category": "documentation site",
+      "url": "https://docs.firecrawl.dev",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 4271.32,
+      "markdown_chars": 9591,
+      "links_count": 29,
+      "title": "Introduction | Firecrawl",
+      "source_url": "https://docs.firecrawl.dev",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl",
+        "Documentation",
+        "API"
+      ],
+      "term_hits": [
+        "Firecrawl",
+        "Documentation",
+        "API"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "> Documentation Index\n> -------------------\n> \n> Fetch the complete documentation index at: [/llms.txt](https://docs.firecrawl.dev/llms.txt)\n> \n> Use this file to discover all available pages before exploring further.\n\n[Skip to main content](https://docs.firecrawl.dev/#content-area)\n\n**For AI agents"
+    },
+    {
+      "name": "firecrawl_llms_txt",
+      "round": 3,
+      "category": "plain text docs manifest",
+      "url": "https://docs.firecrawl.dev/llms.txt",
+      "http_status": 200,
+      "api_success": true,
+      "usable": true,
+      "complete_term_match": true,
+      "elapsed_ms": 950.84,
+      "markdown_chars": 21898,
+      "links_count": 0,
+      "title": null,
+      "source_url": "https://docs.firecrawl.dev/llms.txt",
+      "target_status_code": 200,
+      "expected_error": false,
+      "error_signal": false,
+      "expected_terms": [
+        "Firecrawl",
+        "docs"
+      ],
+      "term_hits": [
+        "Firecrawl",
+        "docs"
+      ],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "\\# Firecrawl Docs ## Docs - \\[FIRE-1 Agent (Beta)\\](https://docs.firecrawl.dev/agents/fire-1-extract.md): FIRE-1 is an AI agent that enables intelligent navigation and interaction with web pages - \\[Build with AI\\](https://docs.firecrawl.dev/ai-onboarding.md): Everything you need to onboard your AI "
+    }
+  ],
+  "scrape_aggregate": [
+    {
+      "name": "example_static",
+      "category": "simple static page",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 3,
+      "p50_ms": 751.94,
+      "p95_ms": 1063.36,
+      "median_markdown_chars": 180,
+      "median_links": 1,
+      "titles": [
+        "Example Domain"
+      ],
+      "errors": []
+    },
+    {
+      "name": "iana_example_domains",
+      "category": "stable reference page",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 3,
+      "p50_ms": 2330.98,
+      "p95_ms": 2576.1,
+      "median_markdown_chars": 930,
+      "median_links": 3,
+      "titles": [
+        "Example Domains"
+      ],
+      "errors": []
+    },
+    {
+      "name": "firecrawl_test_site",
+      "category": "Firecrawl-maintained test site",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 3,
+      "p50_ms": 1136.62,
+      "p95_ms": 1574.35,
+      "median_markdown_chars": 1125,
+      "median_links": 3,
+      "titles": [
+        "Firecrawl Test Website"
+      ],
+      "errors": []
+    },
+    {
+      "name": "quotes_static",
+      "category": "static scraping practice site",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 0,
+      "p50_ms": 1931.2,
+      "p95_ms": 2081.5,
+      "median_markdown_chars": 4318,
+      "median_links": 46,
+      "titles": [
+        "Quotes to Scrape"
+      ],
+      "errors": []
+    },
+    {
+      "name": "quotes_js",
+      "category": "JavaScript-rendered practice site",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 0,
+      "p50_ms": 2158.51,
+      "p95_ms": 2198.68,
+      "median_markdown_chars": 1574,
+      "median_links": 2,
+      "titles": [
+        "Quotes to Scrape"
+      ],
+      "errors": []
+    },
+    {
+      "name": "books_home",
+      "category": "ecommerce-style listing page",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 0,
+      "p50_ms": 1497.15,
+      "p95_ms": 2303.1,
+      "median_markdown_chars": 9222,
+      "median_links": 22,
+      "titles": [
+        "\n    All products | Books to Scrape - Sandbox\n"
+      ],
+      "errors": []
+    },
+    {
+      "name": "books_product",
+      "category": "ecommerce product page",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 3,
+      "p50_ms": 1696.97,
+      "p95_ms": 1853.56,
+      "median_markdown_chars": 1913,
+      "median_links": 3,
+      "titles": [
+        "\n    A Light in the Attic | Books to Scrape - Sandbox\n"
+      ],
+      "errors": []
+    },
+    {
+      "name": "firecrawl_docs",
+      "category": "documentation site",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 3,
+      "p50_ms": 5059.46,
+      "p95_ms": 5916.62,
+      "median_markdown_chars": 9591,
+      "median_links": 29,
+      "titles": [
+        "Introduction | Firecrawl"
+      ],
+      "errors": []
+    },
+    {
+      "name": "firecrawl_llms_txt",
+      "category": "plain text docs manifest",
+      "runs": 3,
+      "api_success": 3,
+      "usable": 3,
+      "complete_term_match": 3,
+      "p50_ms": 1043.83,
+      "p95_ms": 1212.77,
+      "median_markdown_chars": 21898,
+      "median_links": 0,
+      "titles": [],
+      "errors": []
+    }
+  ],
+  "edge_scrape": [
+    {
+      "name": "dummy_pdf",
+      "round": null,
+      "category": "PDF file",
+      "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "http_status": 500,
+      "api_success": false,
+      "usable": false,
+      "complete_term_match": false,
+      "elapsed_ms": 206.59,
+      "markdown_chars": 0,
+      "links_count": 0,
+      "title": null,
+      "source_url": null,
+      "target_status_code": null,
+      "expected_error": false,
+      "error_signal": true,
+      "expected_terms": [
+        "dummy",
+        "PDF"
+      ],
+      "term_hits": [],
+      "warnings": null,
+      "error": "All scraping engines failed to retrieve content from this URL. Engines tried: [pdf]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. Check your server logs for more detailed error information from each engine.",
+      "markdown_sample": ""
+    },
+    {
+      "name": "example_404",
+      "round": null,
+      "category": "404 response",
+      "url": "https://example.com/not-found",
+      "http_status": 200,
+      "api_success": true,
+      "usable": false,
+      "complete_term_match": true,
+      "elapsed_ms": 600.95,
+      "markdown_chars": 180,
+      "links_count": 1,
+      "title": "Example Domain",
+      "source_url": "https://example.com/not-found",
+      "target_status_code": 404,
+      "expected_error": true,
+      "error_signal": true,
+      "expected_terms": [],
+      "term_hits": [],
+      "warnings": null,
+      "error": "",
+      "markdown_sample": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)"
+    }
+  ],
+  "formats": [
+    {
+      "name": "html_raw_links",
+      "url": "https://example.com",
+      "http_status": 200,
+      "api_success": true,
+      "elapsed_ms": 595.05,
+      "markdown_chars": 180,
+      "html_chars": 258,
+      "raw_html_chars": 528,
+      "links_count": 1,
+      "images_count": 0,
+      "screenshot_present": false,
+      "screenshot_sample": "",
+      "summary_chars": 0,
+      "json_present": false,
+      "json_value": null,
+      "warnings": null,
+      "error": ""
+    },
+    {
+      "name": "images_on_books",
+      "url": "https://books.toscrape.com/",
+      "http_status": 200,
+      "api_success": true,
+      "elapsed_ms": 1531.19,
+      "markdown_chars": 9222,
+      "html_chars": 0,
+      "raw_html_chars": 0,
+      "links_count": 22,
+      "images_count": 20,
+      "screenshot_present": false,
+      "screenshot_sample": "",
+      "summary_chars": 0,
+      "json_present": false,
+      "json_value": null,
+      "warnings": null,
+      "error": ""
+    },
+    {
+      "name": "screenshot_viewport",
+      "url": "https://example.com",
+      "http_status": 500,
+      "api_success": false,
+      "elapsed_ms": 8.36,
+      "markdown_chars": 0,
+      "html_chars": 0,
+      "raw_html_chars": 0,
+      "links_count": 0,
+      "images_count": 0,
+      "screenshot_present": false,
+      "screenshot_sample": "",
+      "summary_chars": 0,
+      "json_present": false,
+      "json_value": null,
+      "warnings": null,
+      "error": "All scraping engines failed to retrieve content from this URL. Engines tried: []. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. Check your server logs for more detailed error information from each engine."
+    },
+    {
+      "name": "summary_without_llm_key",
+      "url": "https://example.com",
+      "http_status": 500,
+      "api_success": false,
+      "elapsed_ms": 585.32,
+      "markdown_chars": 0,
+      "html_chars": 0,
+      "raw_html_chars": 0,
+      "links_count": 0,
+      "images_count": 0,
+      "screenshot_present": false,
+      "screenshot_sample": "",
+      "summary_chars": 0,
+      "json_present": false,
+      "json_value": null,
+      "warnings": null,
+      "error": "An error occurred. Please check your logs for more details. Error ID: 019ea600-7cd6-7188-a441-32fbdd4ff0f9"
+    },
+    {
+      "name": "json_object_format_without_llm_key",
+      "url": "https://example.com",
+      "http_status": 200,
+      "api_success": true,
+      "elapsed_ms": 475.64,
+      "markdown_chars": 0,
+      "html_chars": 0,
+      "raw_html_chars": 0,
+      "links_count": 0,
+      "images_count": 0,
+      "screenshot_present": false,
+      "screenshot_sample": "",
+      "summary_chars": 0,
+      "json_present": false,
+      "json_value": null,
+      "warnings": null,
+      "error": ""
+    },
+    {
+      "name": "json_legacy_options_without_llm_key",
+      "url": "https://example.com",
+      "http_status": 400,
+      "api_success": false,
+      "elapsed_ms": 3.82,
+      "markdown_chars": 0,
+      "html_chars": 0,
+      "raw_html_chars": 0,
+      "links_count": 0,
+      "images_count": 0,
+      "screenshot_present": false,
+      "screenshot_sample": "",
+      "summary_chars": 0,
+      "json_present": false,
+      "json_value": null,
+      "warnings": null,
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes"
+    },
+    {
+      "name": "pdf_parse_true",
+      "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "http_status": 400,
+      "api_success": false,
+      "elapsed_ms": 6.71,
+      "markdown_chars": 0,
+      "html_chars": 0,
+      "raw_html_chars": 0,
+      "links_count": 0,
+      "images_count": 0,
+      "screenshot_present": false,
+      "screenshot_sample": "",
+      "summary_chars": 0,
+      "json_present": false,
+      "json_value": null,
+      "warnings": null,
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes"
+    },
+    {
+      "name": "pdf_parse_false",
+      "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "http_status": 400,
+      "api_success": false,
+      "elapsed_ms": 12.25,
+      "markdown_chars": 0,
+      "html_chars": 0,
+      "raw_html_chars": 0,
+      "links_count": 0,
+      "images_count": 0,
+      "screenshot_present": false,
+      "screenshot_sample": "",
+      "summary_chars": 0,
+      "json_present": false,
+      "json_value": null,
+      "warnings": null,
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes"
+    }
+  ],
+  "map": [
+    {
+      "name": "current_docs_books_include",
+      "style": "current-docs-style",
+      "url": "https://books.toscrape.com/",
+      "http_status": 200,
+      "api_success": true,
+      "elapsed_ms": 1791.19,
+      "links_count": 0,
+      "first_links": [],
+      "warning": "Only 0 result(s) found. For broader coverage, try mapping the base domain: toscrape.com",
+      "error": ""
+    },
+    {
+      "name": "legacy_books_ignore_sitemap_false",
+      "style": "local-openapi-style",
+      "url": "https://books.toscrape.com/",
+      "http_status": 400,
+      "api_success": false,
+      "elapsed_ms": 5.76,
+      "links_count": 0,
+      "first_links": [],
+      "warning": null,
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes"
+    },
+    {
+      "name": "legacy_books_sitemap_only",
+      "style": "local-openapi-style",
+      "url": "https://books.toscrape.com/",
+      "http_status": 400,
+      "api_success": false,
+      "elapsed_ms": 2.99,
+      "links_count": 0,
+      "first_links": [],
+      "warning": null,
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes"
+    },
+    {
+      "name": "legacy_toscrape_root",
+      "style": "local-openapi-style",
+      "url": "https://toscrape.com/",
+      "http_status": 400,
+      "api_success": false,
+      "elapsed_ms": 2.59,
+      "links_count": 0,
+      "first_links": [],
+      "warning": null,
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes"
+    },
+    {
+      "name": "current_docs_firecrawl_include",
+      "style": "current-docs-style",
+      "url": "https://docs.firecrawl.dev",
+      "http_status": 200,
+      "api_success": true,
+      "elapsed_ms": 1083.19,
+      "links_count": 0,
+      "first_links": [],
+      "warning": "Only 0 result(s) found. For broader coverage, try mapping the base domain: firecrawl.dev",
+      "error": ""
+    },
+    {
+      "name": "legacy_firecrawl_sitemap_only",
+      "style": "local-openapi-style",
+      "url": "https://docs.firecrawl.dev",
+      "http_status": 400,
+      "api_success": false,
+      "elapsed_ms": 3.02,
+      "links_count": 0,
+      "first_links": [],
+      "warning": null,
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes"
+    }
+  ],
+  "crawl": [
+    {
+      "name": "crawl_quotes_limit_5_depth_1",
+      "kind": "crawl",
+      "job_id": "019ea600-9c06-73fa-afba-937acc87dfb3",
+      "start_http_status": 200,
+      "start_success": true,
+      "final_http_status": 200,
+      "final_status": "completed",
+      "completed": 5,
+      "total": 5,
+      "data_count": 5,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "polls": [
+        {
+          "poll": 1,
+          "status_code": 200,
+          "elapsed_ms": 47.38,
+          "status": "scraping",
+          "completed": 0,
+          "total": 1,
+          "data_count": 0,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 2,
+          "status_code": 200,
+          "elapsed_ms": 15.57,
+          "status": "scraping",
+          "completed": 1,
+          "total": 5,
+          "data_count": 1,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 3,
+          "status_code": 200,
+          "elapsed_ms": 15.38,
+          "status": "scraping",
+          "completed": 3,
+          "total": 5,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 4,
+          "status_code": 200,
+          "elapsed_ms": 69.59,
+          "status": "completed",
+          "completed": 5,
+          "total": 5,
+          "data_count": 5,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        }
+      ],
+      "urls": [
+        "https://quotes.toscrape.com/",
+        "https://quotes.toscrape.com/tag/change/page/1/",
+        "https://quotes.toscrape.com/login",
+        "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+        "https://quotes.toscrape.com/author/Albert-Einstein"
+      ],
+      "titles": [
+        "Quotes to Scrape",
+        "Quotes to Scrape",
+        "Quotes to Scrape",
+        "Quotes to Scrape",
+        "Quotes to Scrape"
+      ],
+      "warning": null,
+      "error": null
+    },
+    {
+      "name": "crawl_books_limit_5_depth_1",
+      "kind": "crawl",
+      "job_id": "019ea600-be19-7239-a077-32637d67ecc1",
+      "start_http_status": 200,
+      "start_success": true,
+      "final_http_status": 200,
+      "final_status": "completed",
+      "completed": 5,
+      "total": 5,
+      "data_count": 5,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "polls": [
+        {
+          "poll": 1,
+          "status_code": 200,
+          "elapsed_ms": 146.53,
+          "status": "scraping",
+          "completed": 0,
+          "total": 4,
+          "data_count": 0,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 2,
+          "status_code": 200,
+          "elapsed_ms": 13.46,
+          "status": "scraping",
+          "completed": 3,
+          "total": 5,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 3,
+          "status_code": 200,
+          "elapsed_ms": 11.06,
+          "status": "scraping",
+          "completed": 5,
+          "total": 5,
+          "data_count": 5,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 4,
+          "status_code": 200,
+          "elapsed_ms": 19.65,
+          "status": "scraping",
+          "completed": 5,
+          "total": 5,
+          "data_count": 5,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 5,
+          "status_code": 200,
+          "elapsed_ms": 20.46,
+          "status": "scraping",
+          "completed": 5,
+          "total": 5,
+          "data_count": 5,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 6,
+          "status_code": 200,
+          "elapsed_ms": 33.1,
+          "status": "scraping",
+          "completed": 5,
+          "total": 5,
+          "data_count": 5,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 7,
+          "status_code": 200,
+          "elapsed_ms": 86.0,
+          "status": "completed",
+          "completed": 5,
+          "total": 5,
+          "data_count": 5,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        }
+      ],
+      "urls": [
+        "https://books.toscrape.com/",
+        "https://books.toscrape.com/catalogue/category/books_1/index.html",
+        "https://books.toscrape.com/catalogue/category/books/travel_2/index.html",
+        "https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html",
+        "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html"
+      ],
+      "titles": [
+        "\n    All products | Books to Scrape - Sandbox\n",
+        "\n    Books | \n     Books to Scrape - Sandbox\n\n",
+        "\n    Travel | \n     Books to Scrape - Sandbox\n\n",
+        "\n    Historical Fiction | \n     Books to Scrape - Sandbox\n\n",
+        "\n    Mystery | \n     Books to Scrape - Sandbox\n\n"
+      ],
+      "warning": null,
+      "error": null
+    },
+    {
+      "name": "crawl_books_include_catalogue_limit_5",
+      "kind": "crawl",
+      "job_id": "019ea600-f8b2-7278-b7ef-0c9e146cb655",
+      "start_http_status": 200,
+      "start_success": true,
+      "final_http_status": 200,
+      "final_status": "completed",
+      "completed": 4,
+      "total": 4,
+      "data_count": 4,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "polls": [
+        {
+          "poll": 1,
+          "status_code": 200,
+          "elapsed_ms": 85.87,
+          "status": "scraping",
+          "completed": 0,
+          "total": 1,
+          "data_count": 0,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 2,
+          "status_code": 200,
+          "elapsed_ms": 11.17,
+          "status": "scraping",
+          "completed": 0,
+          "total": 4,
+          "data_count": 0,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 3,
+          "status_code": 200,
+          "elapsed_ms": 10.85,
+          "status": "scraping",
+          "completed": 2,
+          "total": 4,
+          "data_count": 2,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 4,
+          "status_code": 200,
+          "elapsed_ms": 18.79,
+          "status": "scraping",
+          "completed": 4,
+          "total": 4,
+          "data_count": 4,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 5,
+          "status_code": 200,
+          "elapsed_ms": 15.46,
+          "status": "scraping",
+          "completed": 4,
+          "total": 4,
+          "data_count": 4,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 6,
+          "status_code": 200,
+          "elapsed_ms": 11.21,
+          "status": "scraping",
+          "completed": 4,
+          "total": 4,
+          "data_count": 4,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 7,
+          "status_code": 200,
+          "elapsed_ms": 10.2,
+          "status": "completed",
+          "completed": 4,
+          "total": 4,
+          "data_count": 4,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        }
+      ],
+      "urls": [
+        "https://books.toscrape.com/catalogue/category/books_1/index.html",
+        "https://books.toscrape.com/catalogue/category/books/travel_2/index.html",
+        "https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html",
+        "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html"
+      ],
+      "titles": [
+        "\n    Books | \n     Books to Scrape - Sandbox\n\n",
+        "\n    Travel | \n     Books to Scrape - Sandbox\n\n",
+        "\n    Historical Fiction | \n     Books to Scrape - Sandbox\n\n",
+        "\n    Mystery | \n     Books to Scrape - Sandbox\n\n"
+      ],
+      "warning": null,
+      "error": null
+    }
+  ],
+  "batch": [
+    {
+      "name": "batch_scrape_three_small_urls",
+      "kind": "batch",
+      "job_id": "019ea601-321f-7480-a212-e26cf20c7134",
+      "start_http_status": 200,
+      "start_success": true,
+      "final_http_status": 200,
+      "final_status": "completed",
+      "completed": 3,
+      "total": 3,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "polls": [
+        {
+          "poll": 1,
+          "status_code": 200,
+          "elapsed_ms": 14.66,
+          "status": "scraping",
+          "completed": 3,
+          "total": 3,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 2,
+          "status_code": 200,
+          "elapsed_ms": 12.65,
+          "status": "scraping",
+          "completed": 3,
+          "total": 3,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 3,
+          "status_code": 200,
+          "elapsed_ms": 12.15,
+          "status": "scraping",
+          "completed": 3,
+          "total": 3,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 4,
+          "status_code": 200,
+          "elapsed_ms": 12.64,
+          "status": "scraping",
+          "completed": 3,
+          "total": 3,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 5,
+          "status_code": 200,
+          "elapsed_ms": 39.67,
+          "status": "scraping",
+          "completed": 3,
+          "total": 3,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 6,
+          "status_code": 200,
+          "elapsed_ms": 15.83,
+          "status": "scraping",
+          "completed": 3,
+          "total": 3,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        },
+        {
+          "poll": 7,
+          "status_code": 200,
+          "elapsed_ms": 13.38,
+          "status": "completed",
+          "completed": 3,
+          "total": 3,
+          "data_count": 3,
+          "error_count": 0,
+          "creditsUsed": -1,
+          "warning": null,
+          "error": null
+        }
+      ],
+      "urls": [
+        "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+        "https://example.com",
+        "https://quotes.toscrape.com/"
+      ],
+      "titles": [
+        "\n    A Light in the Attic | Books to Scrape - Sandbox\n",
+        "Example Domain",
+        "Quotes to Scrape"
+      ],
+      "warning": null,
+      "error": null
+    }
+  ],
+  "search": {
+    "name": "search_example_domain",
+    "http_status": 200,
+    "api_success": true,
+    "elapsed_ms": 205.38,
+    "data_count": 0,
+    "warning": null,
+    "error": "",
+    "sample": []
+  },
+  "errors": [
+    {
+      "name": "invalid_url_validation",
+      "http_status": 400,
+      "http_ok": false,
+      "api_success": false,
+      "elapsed_ms": 2.91,
+      "markdown_chars": 0,
+      "target_status_code": null,
+      "warning": null,
+      "error": "URL must have a valid top-level domain or be a valid path",
+      "raw_sample": "{\"success\":false,\"code\":\"BAD_REQUEST\",\"error\":\"URL must have a valid top-level domain or be a valid path\",\"details\":[{\"code\":\"custom\",\"path\":[\"url\"],\"message\":\"URL must have a valid top-level domain or be a valid path\"}]}"
+    },
+    {
+      "name": "target_404_response",
+      "http_status": 200,
+      "http_ok": true,
+      "api_success": true,
+      "elapsed_ms": 465.78,
+      "markdown_chars": 180,
+      "target_status_code": 404,
+      "warning": null,
+      "error": "",
+      "raw_sample": "{\"success\":true,\"data\":{\"markdown\":\"Example Domain\\n==============\\n\\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\\n\\n[Learn more](https://iana.org/domains/example)\",\"metadata\":{\"viewport\":\"width=device-width, initial-scale=1\",\"title\":\"Example Domain\",\"language\":\"en\",\"scrapeId\":\"019ea601-6aeb-7033-89bb-e8a83c5ba458\",\"sourceURL\":\"https://example.com/not-found\",\"url\":\"https://example.com/not-found\",\"statusCode\":404,\"error\":\"Not Found\",\"contentType\":\"text/html\",\"proxyUsed\":\"basic\",\"creditsUsed\":1,\"concurrencyLimited\":false}}}"
+    }
+  ],
+  "health": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 7.18,
+    "bytes": 76,
+    "json": {
+      "message": "Firecrawl API",
+      "documentation_url": "https://docs.firecrawl.dev"
+    },
+    "raw_sample": "{\"message\":\"Firecrawl API\",\"documentation_url\":\"https://docs.firecrawl.dev\"}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  },
+  "summary": {
+    "direct_fetch_total": 11,
+    "direct_fetch_ok": 10,
+    "scrape_attempts": 27,
+    "scrape_api_success": 27,
+    "scrape_usable": 27,
+    "scrape_p50_ms": 1696.97,
+    "scrape_p95_ms": 4823.02,
+    "format_total": 8,
+    "format_usable": 2,
+    "map_total": 6,
+    "map_with_links": 0,
+    "crawl_total": 3,
+    "crawl_completed": 3,
+    "batch_total": 1,
+    "batch_completed": 1,
+    "search_total": 1,
+    "search_with_data": 0,
+    "error_tests_total": 2,
+    "error_tests_explicit": 2
+  },
+  "completed_at": "2026-06-08T06:52:23.253437+00:00"
+}

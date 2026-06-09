@@ -1,0 +1,304 @@
+{
+  "test": {
+    "name": "crawl_quotes_limit_5_depth_1",
+    "url": "https://quotes.toscrape.com/",
+    "payload": {
+      "limit": 5,
+      "maxDiscoveryDepth": 1,
+      "sitemap": "skip",
+      "ignoreQueryParameters": true,
+      "delay": 0.5,
+      "scrapeOptions": {
+        "formats": [
+          "markdown",
+          "links"
+        ],
+        "onlyMainContent": true,
+        "maxAge": 0,
+        "timeout": 45000
+      }
+    }
+  },
+  "payload": {
+    "url": "https://quotes.toscrape.com/",
+    "limit": 5,
+    "maxDiscoveryDepth": 1,
+    "sitemap": "skip",
+    "ignoreQueryParameters": true,
+    "delay": 0.5,
+    "scrapeOptions": {
+      "formats": [
+        "markdown",
+        "links"
+      ],
+      "onlyMainContent": true,
+      "maxAge": 0,
+      "timeout": 45000
+    }
+  },
+  "start_result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 430.73,
+    "bytes": 136,
+    "json": {
+      "success": true,
+      "id": "019ea600-9c06-73fa-afba-937acc87dfb3",
+      "url": "http://localhost:3002/v2/crawl/019ea600-9c06-73fa-afba-937acc87dfb3"
+    },
+    "raw_sample": "{\"success\":true,\"id\":\"019ea600-9c06-73fa-afba-937acc87dfb3\",\"url\":\"http://localhost:3002/v2/crawl/019ea600-9c06-73fa-afba-937acc87dfb3\"}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  },
+  "final_result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 69.59,
+    "bytes": 17244,
+    "json": {
+      "success": true,
+      "status": "completed",
+      "completed": 5,
+      "total": 5,
+      "creditsUsed": -1,
+      "expiresAt": "2026-06-09T06:52:06.000Z",
+      "data": [
+        {
+          "links": [
+            "https://quotes.toscrape.com/",
+            "https://quotes.toscrape.com/login",
+            "https://quotes.toscrape.com/author/Albert-Einstein",
+            "https://quotes.toscrape.com/tag/change/page/1/",
+            "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+            "https://quotes.toscrape.com/tag/thinking/page/1/",
+            "https://quotes.toscrape.com/tag/world/page/1/",
+            "https://quotes.toscrape.com/author/J-K-Rowling",
+            "https://quotes.toscrape.com/tag/abilities/page/1/",
+            "https://quotes.toscrape.com/tag/choices/page/1/",
+            "https://quotes.toscrape.com/tag/inspirational/page/1/",
+            "https://quotes.toscrape.com/tag/life/page/1/",
+            "https://quotes.toscrape.com/tag/live/page/1/",
+            "https://quotes.toscrape.com/tag/miracle/page/1/",
+            "https://quotes.toscrape.com/tag/miracles/page/1/",
+            "https://quotes.toscrape.com/author/Jane-Austen",
+            "https://quotes.toscrape.com/tag/aliteracy/page/1/",
+            "https://quotes.toscrape.com/tag/books/page/1/",
+            "https://quotes.toscrape.com/tag/classic/page/1/",
+            "https://quotes.toscrape.com/tag/humor/page/1/",
+            "https://quotes.toscrape.com/author/Marilyn-Monroe",
+            "https://quotes.toscrape.com/tag/be-yourself/page/1/",
+            "https://quotes.toscrape.com/tag/adulthood/page/1/",
+            "https://quotes.toscrape.com/tag/success/page/1/",
+            "https://quotes.toscrape.com/tag/value/page/1/",
+            "https://quotes.toscrape.com/author/Andre-Gide",
+            "https://quotes.toscrape.com/tag/love/page/1/",
+            "https://quotes.toscrape.com/author/Thomas-A-Edison",
+            "https://quotes.toscrape.com/tag/edison/page/1/",
+            "https://quotes.toscrape.com/tag/failure/page/1/",
+            "https://quotes.toscrape.com/tag/paraphrased/page/1/",
+            "https://quotes.toscrape.com/author/Eleanor-Roosevelt",
+            "https://quotes.toscrape.com/tag/misattributed-eleanor-roosevelt/page/1/",
+            "https://quotes.toscrape.com/author/Steve-Martin",
+            "https://quotes.toscrape.com/tag/obvious/page/1/",
+            "https://quotes.toscrape.com/tag/simile/page/1/",
+            "https://quotes.toscrape.com/tag/love/",
+            "https://quotes.toscrape.com/tag/inspirational/",
+            "https://quotes.toscrape.com/tag/life/",
+            "https://quotes.toscrape.com/tag/humor/",
+            "https://quotes.toscrape.com/tag/books/",
+            "https://quotes.toscrape.com/tag/reading/",
+            "https://quotes.toscrape.com/tag/friendship/",
+            "https://quotes.toscrape.com/tag/friends/",
+            "https://quotes.toscrape.com/tag/truth/",
+            "https://quotes.toscrape.com/tag/simile/"
+          ],
+          "markdown": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein [(about)](https://quotes.toscrape.com/author/Albert-Einstein)\n\nTags: [change](https://quotes.toscrape.com/tag/change/page/1/)\n [deep-thoughts](https://quotes.toscrape.com/tag/deep-thoughts/page/1/)\n [thinking](https://quotes.toscrape.com/tag/thinking/page/1/)\n [world](https://quotes.toscrape.com/tag/world/page/1/)\n\n“It is our choices, Harry, that show what we truly are, far more than our abilities.” by J.K. Rowling [(about)](https://quotes.toscrape.com/author/J-K-Rowling)\n\nTags: [abilities](https://quotes.toscrape.com/tag/abilities/page/1/)\n [choices](https://quotes.toscrape.com/tag/choices/page/1/)\n\n“There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.” by Albert Einstein [(about)](https://quotes.toscrape.com/author/Albert-Einstein)\n\nTags: [inspirational](https://quotes.toscrape.com/tag/inspirational/page/1/)\n [life](https://quotes.toscrape.com/tag/life/page/1/)\n [live](https://quotes.toscrape.com/tag/live/page/1/)\n [miracle](https://quotes.toscrape.com/tag/miracle/page/1/)\n [miracles](https://quotes.toscrape.com/tag/miracles/page/1/)\n\n“The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.” by Jane Austen [(about)](https://quotes.toscrape.com/author/Jane-Austen)\n\nTags: [aliteracy](https://quotes.toscrape.com/tag/aliteracy/page/1/)\n [books](https://quotes.toscrape.com/tag/books/page/1/)\n [classic](https://quotes.toscrape.com/tag/classic/page/1/)\n [humor](https://quotes.toscrape.com/tag/humor/page/1/)\n\n“Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.” by Marilyn Monroe [(about)](https://quotes.toscrape.com/author/Marilyn-Monroe)\n\nTags: [be-yourself](https://quotes.toscrape.com/tag/be-yourself/page/1/)\n [inspirational](https://quotes.toscrape.com/tag/inspirational/page/1/)\n\n“Try not to become a man of success. Rather become a man of value.” by Albert Einstein [(about)](https://quotes.toscrape.com/author/Albert-Einstein)\n\nTags: [adulthood](https://quotes.toscrape.com/tag/adulthood/page/1/)\n [success](https://quotes.toscrape.com/tag/success/page/1/)\n [value](https://quotes.toscrape.com/tag/value/page/1/)\n\n“It is better to be hated for what you are than to be loved for what you are not.” by André Gide [(about)](https://quotes.toscrape.com/author/Andre-Gide)\n\nTags: [life](https://quotes.toscrape.com/tag/life/page/1/)\n [love](https://quotes.toscrape.com/tag/love/page/1/)\n\n“I have not failed. I've just found 10,000 ways that won't work.” by Thomas A. Edison [(about)](https://quotes.toscrape.com/author/Thomas-A-Edison)\n\nTags: [edison](https://quotes.toscrape.com/tag/edison/page/1/)\n [failure](https://quotes.toscrape.com/tag/failure/page/1/)\n [inspirational](https://quotes.toscrape.com/tag/inspirational/page/1/)\n [paraphrased](https://quotes.toscrape.com/tag/paraphrased/page/1/)\n\n“A woman is like a tea bag; you never know how strong it is until it's in hot water.” by Eleanor Roosevelt [(about)](https://quotes.toscrape.com/author/Eleanor-Roosevelt)\n\nTags: [misattributed-eleanor-roosevelt](https://quotes.toscrape.com/tag/misattributed-eleanor-roosevelt/page/1/)\n\n“A day without sunshine is like, you know, night.” by Steve Martin [(about)](https://quotes.toscrape.com/author/Steve-Martin)\n\nTags: [humor](https://quotes.toscrape.com/tag/humor/page/1/)\n [obvious](https://quotes.toscrape.com/tag/obvious/page/1/)\n [simile](https://quotes.toscrape.com/tag/simile/page/1/)\n\nTop Ten tags\n------------\n\n[love](https://quotes.toscrape.com/tag/love/) [inspirational](https://quotes.toscrape.com/tag/inspirational/) [life](https://quotes.toscrape.com/tag/life/) [humor](https://quotes.toscrape.com/tag/humor/) [books](https://quotes.toscrape.com/tag/books/) [reading](https://quotes.toscrape.com/tag/reading/) [friendship](https://quotes.toscrape.com/tag/friendship/) [friends](https://quotes.toscrape.com/tag/friends/) [truth](https://quotes.toscrape.com/tag/truth/) [simile](https://quotes.toscrape.com/tag/simile/)",
+          "metadata": {
+            "url": "https://quotes.toscrape.com/",
+            "title": "Quotes to Scrape",
+            "keywords": [
+              "change,deep-thoughts,thinking,world",
+              "abilities,choices",
+              "inspirational,life,live,miracle,miracles",
+              "aliteracy,books,classic,humor",
+              "be-yourself,inspirational",
+              "adulthood,success,value",
+              "life,love",
+              "edison,failure,inspirational,paraphrased",
+              "misattributed-eleanor-roosevelt",
+              "humor,obvious,simile"
+            ],
+            "language": "en",
+            "scrapeId": "019ea600-9eeb-70f1-a29c-613d1bc0df7d",
+            "proxyUsed": "basic",
+            "sourceURL": "https://quotes.toscrape.com/",
+            "statusCode": 200,
+            "contentType": "text/html; charset=utf-8",
+            "creditsUsed": 1
+          }
+        },
+        {
+          "links": [
+            "https://quotes.toscrape.com/",
+            "https://quotes.toscrape.com/login",
+            "https://quotes.toscrape.com/tag/change/page/1/",
+            "https://quotes.toscrape.com/author/Albert-Einstein",
+            "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+            "https://quotes.toscrape.com/tag/thinking/page/1/",
+            "https://quotes.toscrape.com/tag/world/page/1/",
+            "https://quotes.toscrape.com/tag/love/",
+            "https://quotes.toscrape.com/tag/inspirational/",
+            "https://quotes.toscrape.com/tag/life/",
+            "https://quotes.toscrape.com/tag/humor/",
+            "https://quotes.toscrape.com/tag/books/",
+            "https://quotes.toscrape.com/tag/reading/",
+            "https://quotes.toscrape.com/tag/friendship/",
+            "https://quotes.toscrape.com/tag/friends/",
+            "https://quotes.toscrape.com/tag/truth/",
+            "https://quotes.toscrape.com/tag/simile/"
+          ],
+          "markdown": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n### Viewing tag: [change](https://quotes.toscrape.com/tag/change/page/1/)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein [(about)](https://quotes.toscrape.com/author/Albert-Einstein)\n\nTags: [change](https://quotes.toscrape.com/tag/change/page/1/)\n [deep-thoughts](https://quotes.toscrape.com/tag/deep-thoughts/page/1/)\n [thinking](https://quotes.toscrape.com/tag/thinking/page/1/)\n [world](https://quotes.toscrape.com/tag/world/page/1/)\n\nTop Ten tags\n------------\n\n[love](https://quotes.toscrape.com/tag/love/) [inspirational](https://quotes.toscrape.com/tag/inspirational/) [life](https://quotes.toscrape.com/tag/life/) [humor](https://quotes.toscrape.com/tag/humor/) [books](https://quotes.toscrape.com/tag/books/) [reading](https://quotes.toscrape.com/tag/reading/) [friendship](https://quotes.toscrape.com/tag/friendship/) [friends](https://quotes.toscrape.com/tag/friends/) [truth](https://quotes.toscrape.com/tag/truth/) [simile](https://quotes.toscrape.com/tag/simile/)",
+          "metadata": {
+            "url": "https://quotes.toscrape.com/tag/change/page/1/",
+            "title": "Quotes to Scrape",
+            "keywords": "change,deep-thoughts,thinking,world",
+            "language": "en",
+            "scrapeId": "019ea600-a840-754e-be1b-2f1d7bab61fc",
+            "proxyUsed": "basic",
+            "sourceURL": "https://quotes.toscrape.com/tag/change/page/1/",
+            "statusCode": 200,
+            "contentType": "text/html; charset=utf-8",
+            "creditsUsed": 1
+          }
+        },
+        {
+          "links": [
+            "https://quotes.toscrape.com/",
+            "https://quotes.toscrape.com/login"
+          ],
+          "markdown": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\nUsername \n\nPassword",
+          "metadata": {
+            "url": "https://quotes.toscrape.com/login",
+            "title": "Quotes to Scrape",
+            "language": "en",
+            "scrapeId": "019ea600-a7d8-719f-b332-5672212360d5",
+            "proxyUsed": "basic",
+            "sourceURL": "https://quotes.toscrape.com/login",
+            "statusCode": 200,
+            "contentType": "text/html; charset=utf-8",
+            "creditsUsed": 1
+          }
+        },
+        {
+          "links": [
+            "https://quotes.toscrape.com/",
+            "https://quotes.toscrape.com/login",
+            "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+            "https://quotes.toscrape.com/author/Albert-Einstein",
+            "https://quotes.toscrape.com/tag/change/page/1/",
+            "https://quotes.toscrape.com/tag/thinking/page/1/",
+            "https://quotes.toscrape.com/tag/world/page/1/",
+            "https://quotes.toscrape.com/tag/love/",
+            "https://quotes.toscrape.com/tag/inspirational/",
+            "https://quotes.toscrape.com/tag/life/",
+            "https://quotes.toscrape.com/tag/humor/",
+            "https://quotes.toscrape.com/tag/books/",
+            "https://quotes.toscrape.com/tag/reading/",
+            "https://quotes.toscrape.com/tag/friendship/",
+            "https://quotes.toscrape.com/tag/friends/",
+            "https://quotes.toscrape.com/tag/truth/",
+            "https://quotes.toscrape.com/tag/simile/"
+          ],
+          "markdown": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n### Viewing tag: [deep-thoughts](https://quotes.toscrape.com/tag/deep-thoughts/page/1/)\n\n“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein [(about)](https://quotes.toscrape.com/author/Albert-Einstein)\n\nTags: [change](https://quotes.toscrape.com/tag/change/page/1/)\n [deep-thoughts](https://quotes.toscrape.com/tag/deep-thoughts/page/1/)\n [thinking](https://quotes.toscrape.com/tag/thinking/page/1/)\n [world](https://quotes.toscrape.com/tag/world/page/1/)\n\nTop Ten tags\n------------\n\n[love](https://quotes.toscrape.com/tag/love/) [inspirational](https://quotes.toscrape.com/tag/inspirational/) [life](https://quotes.toscrape.com/tag/life/) [humor](https://quotes.toscrape.com/tag/humor/) [books](https://quotes.toscrape.com/tag/books/) [reading](https://quotes.toscrape.com/tag/reading/) [friendship](https://quotes.toscrape.com/tag/friendship/) [friends](https://quotes.toscrape.com/tag/friends/) [truth](https://quotes.toscrape.com/tag/truth/) [simile](https://quotes.toscrape.com/tag/simile/)",
+          "metadata": {
+            "url": "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+            "title": "Quotes to Scrape",
+            "keywords": "change,deep-thoughts,thinking,world",
+            "language": "en",
+            "scrapeId": "019ea600-a843-771e-b6f0-97e487be67b2",
+            "proxyUsed": "basic",
+            "sourceURL": "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+            "statusCode": 200,
+            "contentType": "text/html; charset=utf-8",
+            "creditsUsed": 1
+          }
+        },
+        {
+          "links": [
+            "https://quotes.toscrape.com/",
+            "https://quotes.toscrape.com/login"
+          ],
+          "markdown": "[Quotes to Scrape](https://quotes.toscrape.com/)\n\n=================================================\n\n[Login](https://quotes.toscrape.com/login)\n\n### Albert Einstein\n\n**Born:** March 14, 1879 in Ulm, Germany\n\n**Description:**\n\nIn 1879, Albert Einstein was born in Ulm, Germany. He completed his Ph.D. at the University of Zurich by 1909. His 1905 paper explaining the photoelectric effect, the basis of electronics, earned him the Nobel Prize in 1921. His first paper on Special Relativity Theory, also published in 1905, changed the world. After the rise of the Nazi party, Einstein made Princeton his permanent home, becoming a U.S. citizen in 1940. Einstein, a pacifist during World War I, stayed a firm proponent of social justice and responsibility. He chaired the Emergency Committee of Atomic Scientists, which organized to alert the public to the dangers of atomic warfare.At a symposium, he advised: \"In their struggle for the ethical good, teachers of religion must have the stature to give up the doctrine of a personal God, that is, give up that source of fear and hope which in the past placed such vast power in the hands of priests. In their labors they will have to avail themselves of those forces which are capable of cultivating the Good, the True, and the Beautiful in humanity itself. This is, to be sure a more difficult but an incomparably more worthy task . . . \" (\"Science, Philosophy and Religion, A Symposium,\" published by the Conference on Science, Philosophy and Religion in their Relation to the Democratic Way of Life, Inc., New York, 1941). In a letter to philosopher Eric Gutkind, dated Jan. 3, 1954, Einstein stated: \"The word god is for me nothing more than the expression and product of human weaknesses, the Bible a collection of honorable, but still primitive legends which are nevertheless pretty childish. No interpretation no matter how subtle can (for me) change this,\" (The Guardian, \"Childish superstition: Einstein's letter makes view of religion relatively clear,\" by James Randerson, May 13, 2008). D. 1955.While best known for his mass–energy equivalence formula E = mc2 (which has been dubbed \"the world's most famous equation\"), he received the 1921 Nobel Prize in Physics \"for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\". The latter was pivotal in establishing quantum theory.Einstein thought that Newtonion mechanics was no longer enough to reconcile the laws of classical mechanics with the laws of the electromagnetic field. This led to the development of his special theory of relativity. He realized, however, that the principle of relativity could also be extended to gravitational fields, and with his subsequent theory of gravitation in 1916, he published a paper on the general theory of relativity. He continued to deal with problems of statistical mechanics and quantum theory, which led to his explanations of particle theory and the motion of molecules. He also investigated the thermal properties of light which laid the foundation of the photon theory of light.He was visiting the United States when Adolf Hitler came to power in 1933 and did not go back to Germany. On the eve of World War II, he endorsed a letter to President Franklin D. Roosevelt alerting him to the potential development of \"extremely powerful bombs of a new type\" and recommending that the U.S. begin similar research. This eventually led to what would become the Manhattan Project. Einstein supported defending the Allied forces, but largely denounced the idea of using the newly discovered nuclear fission as a weapon. Later, with Bertrand Russell, Einstein signed the Russell–Einstein Manifesto, which highlighted the danger of nuclear weapons. Einstein was affiliated with the Institute for Advanced Study in Princeton, New Jersey, until his death in 1955.His great intellectual achievements and originality have made the word \"Einstein\" synonymous with genius.More: http://en.wikipedia.org/wiki/Albert\\_E...http://www.nobelprize.org/nobel\\_prize...",
+          "metadata": {
+            "url": "https://quotes.toscrape.com/author/Albert-Einstein",
+            "title": "Quotes to Scrape",
+            "language": "en",
+            "scrapeId": "019ea600-a83d-7388-b671-b36ca8b35770",
+            "proxyUsed": "basic",
+            "sourceURL": "https://quotes.toscrape.com/author/Albert-Einstein",
+            "statusCode": 200,
+            "contentType": "text/html; charset=utf-8",
+            "creditsUsed": 1
+          }
+        }
+      ]
+    },
+    "raw_sample": "{\"success\":true,\"status\":\"completed\",\"completed\":5,\"total\":5,\"creditsUsed\":-1,\"expiresAt\":\"2026-06-09T06:52:06.000Z\",\"data\":[{\"links\":[\"https://quotes.toscrape.com/\",\"https://quotes.toscrape.com/login\",\"https://quotes.toscrape.com/author/Albert-Einstein\",\"https://quotes.toscrape.com/tag/change/page/1/\",\"https://quotes.toscrape.com/tag/deep-thoughts/page/1/\",\"https://quotes.toscrape.com/tag/thinking/page/1/\",\"https://quotes.toscrape.com/tag/world/page/1/\",\"https://quotes.toscrape.com/author/J-K-Rowling\",\"https://quotes.toscrape.com/tag/abilities/page/1/\",\"https://quotes.toscrape.com/tag/choices/page/1/\",\"https://quotes.toscrape.com/tag/inspirational/page/1/\",\"https://quotes.toscrape.com/tag/life/page/1/\",\"https://quotes.toscrape.com/tag/live/page/1/\",\"https://quotes.toscrape.com/tag/miracle/page/1/\",\"https://quotes.toscrape.com/tag/miracles/page/1/\",\"https://quotes.toscrape.com/author/Jane-Austen\",\"https://quotes.toscrape.com/tag/aliteracy/page/1/\",\"https://quotes.toscrape.com/tag/books/page/1/\",\"https://quotes.toscrape.com/tag/classic/page/1/\",\"https://quotes.toscrape.com/tag/humor/page/1/\",\"https://quotes.toscrape.com/author/Marilyn-Monroe\",\"https://quotes.toscrape.com/tag/be-yourself/page/1/\",\"https://quotes.toscrape.com/tag/adulthood/page/1/\",\"https://quotes.toscrape.com/tag/success/page/1/\",\"https://quotes.toscrape.com/tag/value/page/1/\",\"https://quotes.toscrape.com/author/Andre-Gide\",\"https://quotes.toscrape.com/tag/love/page/1/\",\"https://quotes.toscrape.com/author/Thoma",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  },
+  "polls": [
+    {
+      "poll": 1,
+      "status_code": 200,
+      "elapsed_ms": 47.38,
+      "status": "scraping",
+      "completed": 0,
+      "total": 1,
+      "data_count": 0,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 2,
+      "status_code": 200,
+      "elapsed_ms": 15.57,
+      "status": "scraping",
+      "completed": 1,
+      "total": 5,
+      "data_count": 1,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 3,
+      "status_code": 200,
+      "elapsed_ms": 15.38,
+      "status": "scraping",
+      "completed": 3,
+      "total": 5,
+      "data_count": 3,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    },
+    {
+      "poll": 4,
+      "status_code": 200,
+      "elapsed_ms": 69.59,
+      "status": "completed",
+      "completed": 5,
+      "total": 5,
+      "data_count": 5,
+      "error_count": 0,
+      "creditsUsed": -1,
+      "warning": null,
+      "error": null
+    }
+  ]
+}

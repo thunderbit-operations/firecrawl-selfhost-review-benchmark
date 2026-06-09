@@ -1,0 +1,62 @@
+{
+  "test": {
+    "name": "html_raw_links",
+    "url": "https://example.com",
+    "payload": {
+      "formats": [
+        "markdown",
+        "html",
+        "rawHtml",
+        "links"
+      ],
+      "onlyMainContent": true,
+      "maxAge": 0,
+      "timeout": 45000
+    }
+  },
+  "payload": {
+    "url": "https://example.com",
+    "formats": [
+      "markdown",
+      "html",
+      "rawHtml",
+      "links"
+    ],
+    "onlyMainContent": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 595.05,
+    "bytes": 1413,
+    "json": {
+      "success": true,
+      "data": {
+        "markdown": "Example Domain\n==============\n\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\n\n[Learn more](https://iana.org/domains/example)",
+        "rawHtml": "<!DOCTYPE html><html lang=\"en\"><head><title>Example Domain</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more</a></p></div>\n</body></html>",
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1",
+          "language": "en",
+          "title": "Example Domain",
+          "scrapeId": "019ea600-6d56-758f-b82b-ee0e7c4e3adc",
+          "sourceURL": "https://example.com",
+          "url": "https://example.com",
+          "statusCode": 200,
+          "contentType": "text/html",
+          "proxyUsed": "basic",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "html": "<!DOCTYPE html><html lang=\"en\"><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\"https://iana.org/domains/example\">Learn more</a></p></div>\n</body></html>",
+        "links": [
+          "https://iana.org/domains/example"
+        ]
+      }
+    },
+    "raw_sample": "{\"success\":true,\"data\":{\"markdown\":\"Example Domain\\n==============\\n\\nThis domain is for use in documentation examples without needing permission. Avoid use in operations.\\n\\n[Learn more](https://iana.org/domains/example)\",\"rawHtml\":\"<!DOCTYPE html><html lang=\\\"en\\\"><head><title>Example Domain</title><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\\\"https://iana.org/domains/example\\\">Learn more</a></p></div>\\n</body></html>\",\"metadata\":{\"viewport\":\"width=device-width, initial-scale=1\",\"language\":\"en\",\"title\":\"Example Domain\",\"scrapeId\":\"019ea600-6d56-758f-b82b-ee0e7c4e3adc\",\"sourceURL\":\"https://example.com\",\"url\":\"https://example.com\",\"statusCode\":200,\"contentType\":\"text/html\",\"proxyUsed\":\"basic\",\"creditsUsed\":1,\"concurrencyLimited\":false},\"html\":\"<!DOCTYPE html><html lang=\\\"en\\\"><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=\\\"https://iana.org/domains/example\\\">Learn more</a></p></div>\\n</body></html>\",\"links\":[\"https://iana.org/domains/example\"]}}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

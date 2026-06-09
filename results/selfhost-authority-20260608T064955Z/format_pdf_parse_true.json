@@ -1,0 +1,47 @@
+{
+  "test": {
+    "name": "pdf_parse_true",
+    "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "payload": {
+      "formats": [
+        "markdown"
+      ],
+      "parsePDF": true,
+      "maxAge": 0,
+      "timeout": 45000
+    }
+  },
+  "payload": {
+    "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "formats": [
+      "markdown"
+    ],
+    "parsePDF": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": false,
+    "status_code": 400,
+    "elapsed_ms": 6.71,
+    "bytes": 254,
+    "json": {
+      "success": false,
+      "code": "BAD_REQUEST",
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes",
+      "details": [
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "parsePDF"
+          ],
+          "path": [],
+          "message": "Unrecognized key: \"parsePDF\""
+        }
+      ]
+    },
+    "raw_sample": "{\"success\":false,\"code\":\"BAD_REQUEST\",\"error\":\"Unrecognized key in body -- please review the v2 API documentation for request body changes\",\"details\":[{\"code\":\"unrecognized_keys\",\"keys\":[\"parsePDF\"],\"path\":[],\"message\":\"Unrecognized key: \\\"parsePDF\\\"\"}]}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

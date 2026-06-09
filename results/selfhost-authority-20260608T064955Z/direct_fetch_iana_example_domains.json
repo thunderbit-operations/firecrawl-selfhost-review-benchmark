@@ -1,0 +1,23 @@
+{
+  "target": {
+    "name": "iana_example_domains",
+    "url": "https://www.iana.org/help/example-domains",
+    "category": "stable reference page",
+    "expected_terms": [
+      "Example Domains",
+      "documentation"
+    ]
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 634.62,
+    "size_download": 4744,
+    "content_type": "text/html;",
+    "effective_url": "charset=UTF-8 https://www.iana.org/help/example-domains",
+    "bytes": 4744,
+    "sample": "\n\n<!doctype html>\n<html>\n<head>\n\t<title>Example Domains</title>\n\n\t<meta charset=\"utf-8\" />\n\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\t\n    <link rel=\"stylesheet\" href=\"/static/_css/2025.01/iana_website.css\"/>\n    <link rel=\"shortcut icon\" type=\"image/ico\" href=\"/static/_img/bookmark_icon.ico\"/>\n    <script type=\"text/javascript\" src=\"/static/_js/jquery.js\"></script>\n    <script type=\"text/javascr",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

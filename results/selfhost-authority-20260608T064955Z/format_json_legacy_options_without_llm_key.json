@@ -1,0 +1,75 @@
+{
+  "test": {
+    "name": "json_legacy_options_without_llm_key",
+    "url": "https://example.com",
+    "payload": {
+      "formats": [
+        "json"
+      ],
+      "jsonOptions": {
+        "prompt": "Extract the page title.",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "title"
+          ]
+        }
+      },
+      "onlyMainContent": true,
+      "maxAge": 0,
+      "timeout": 45000
+    }
+  },
+  "payload": {
+    "url": "https://example.com",
+    "formats": [
+      "json"
+    ],
+    "jsonOptions": {
+      "prompt": "Extract the page title.",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ]
+      }
+    },
+    "onlyMainContent": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": false,
+    "status_code": 400,
+    "elapsed_ms": 3.82,
+    "bytes": 260,
+    "json": {
+      "success": false,
+      "code": "BAD_REQUEST",
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes",
+      "details": [
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "jsonOptions"
+          ],
+          "path": [],
+          "message": "Unrecognized key: \"jsonOptions\""
+        }
+      ]
+    },
+    "raw_sample": "{\"success\":false,\"code\":\"BAD_REQUEST\",\"error\":\"Unrecognized key in body -- please review the v2 API documentation for request body changes\",\"details\":[{\"code\":\"unrecognized_keys\",\"keys\":[\"jsonOptions\"],\"path\":[],\"message\":\"Unrecognized key: \\\"jsonOptions\\\"\"}]}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

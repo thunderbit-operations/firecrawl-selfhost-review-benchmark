@@ -1,0 +1,78 @@
+{
+  "test": {
+    "name": "json_object_format_without_llm_key",
+    "url": "https://example.com",
+    "payload": {
+      "formats": [
+        {
+          "type": "json",
+          "prompt": "Extract the page title.",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title"
+            ]
+          }
+        }
+      ],
+      "onlyMainContent": true,
+      "maxAge": 0,
+      "timeout": 45000
+    }
+  },
+  "payload": {
+    "url": "https://example.com",
+    "formats": [
+      {
+        "type": "json",
+        "prompt": "Extract the page title.",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "title"
+          ]
+        }
+      }
+    ],
+    "onlyMainContent": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 475.64,
+    "bytes": 346,
+    "json": {
+      "success": true,
+      "data": {
+        "metadata": {
+          "language": "en",
+          "viewport": "width=device-width, initial-scale=1",
+          "title": "Example Domain",
+          "scrapeId": "019ea600-7e7b-7605-9f51-d6868cfdc354",
+          "sourceURL": "https://example.com",
+          "url": "https://example.com",
+          "statusCode": 200,
+          "contentType": "text/html",
+          "proxyUsed": "basic",
+          "creditsUsed": 5,
+          "concurrencyLimited": false
+        }
+      }
+    },
+    "raw_sample": "{\"success\":true,\"data\":{\"metadata\":{\"language\":\"en\",\"viewport\":\"width=device-width, initial-scale=1\",\"title\":\"Example Domain\",\"scrapeId\":\"019ea600-7e7b-7605-9f51-d6868cfdc354\",\"sourceURL\":\"https://example.com\",\"url\":\"https://example.com\",\"statusCode\":200,\"contentType\":\"text/html\",\"proxyUsed\":\"basic\",\"creditsUsed\":5,\"concurrencyLimited\":false}}}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

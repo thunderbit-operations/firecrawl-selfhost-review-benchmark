@@ -1,0 +1,47 @@
+{
+  "test": {
+    "name": "legacy_toscrape_root",
+    "url": "https://toscrape.com/",
+    "payload": {
+      "ignoreSitemap": false,
+      "sitemapOnly": false,
+      "includeSubdomains": true,
+      "limit": 30,
+      "timeout": 30000
+    },
+    "style": "local-openapi-style"
+  },
+  "payload": {
+    "url": "https://toscrape.com/",
+    "ignoreSitemap": false,
+    "sitemapOnly": false,
+    "includeSubdomains": true,
+    "limit": 30,
+    "timeout": 30000
+  },
+  "result": {
+    "ok": false,
+    "status_code": 400,
+    "elapsed_ms": 2.59,
+    "bytes": 296,
+    "json": {
+      "success": false,
+      "code": "BAD_REQUEST",
+      "error": "Unrecognized key in body -- please review the v2 API documentation for request body changes",
+      "details": [
+        {
+          "code": "unrecognized_keys",
+          "keys": [
+            "ignoreSitemap",
+            "sitemapOnly"
+          ],
+          "path": [],
+          "message": "Unrecognized keys: \"ignoreSitemap\", \"sitemapOnly\""
+        }
+      ]
+    },
+    "raw_sample": "{\"success\":false,\"code\":\"BAD_REQUEST\",\"error\":\"Unrecognized key in body -- please review the v2 API documentation for request body changes\",\"details\":[{\"code\":\"unrecognized_keys\",\"keys\":[\"ignoreSitemap\",\"sitemapOnly\"],\"path\":[],\"message\":\"Unrecognized keys: \\\"ignoreSitemap\\\", \\\"sitemapOnly\\\"\"}]}",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}

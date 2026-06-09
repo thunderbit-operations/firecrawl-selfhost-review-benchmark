@@ -1,0 +1,73 @@
+{
+  "target": {
+    "name": "firecrawl_test_site",
+    "url": "https://firecrawl-test-site.vercel.app",
+    "category": "Firecrawl-maintained test site",
+    "expected_terms": [
+      "Firecrawl Test Site",
+      "stable",
+      "scraping"
+    ]
+  },
+  "round": 3,
+  "payload": {
+    "url": "https://firecrawl-test-site.vercel.app",
+    "formats": [
+      "markdown",
+      "links"
+    ],
+    "onlyMainContent": true,
+    "maxAge": 0,
+    "timeout": 45000
+  },
+  "result": {
+    "ok": true,
+    "status_code": 200,
+    "elapsed_ms": 1136.62,
+    "bytes": 2741,
+    "json": {
+      "success": true,
+      "data": {
+        "markdown": "Firecrawl Test Site\n===================\n\nWelcome to the [Firecrawl](https://firecrawl.dev/)\n test website. This site is designed to provide a stable, deterministic environment for testing web scraping and crawling functionality.\n\n[Firecrawl](https://firecrawl.dev/)\n is a powerful open-source API that transforms any website into clean, LLM-ready markdown or structured data. This test site contains various content types and structures to validate scraping capabilities.\n\nThis website contains **no real content** and is not intended to be used for production purposes. It is designed to provide a stable, deterministic environment for testing web scraping and crawling functionality. Content may be outdated or inaccurate. Anything you see here is purely for testing purposes, and does not represent any real content. [Learn more about Firecrawl](https://firecrawl.dev/)\n.\n\nThe [test blog](https://firecrawl-test-site.vercel.app/blog)\n contains sample posts, learn more on the [about page](https://firecrawl-test-site.vercel.app/about)\n. For more information about Firecrawl, visit [firecrawl.dev](https://firecrawl.dev/)\n.",
+        "metadata": {
+          "og:image": "https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/_astro/firecrawl-wordmark.BQ9oBVlk.png",
+          "twitter:url": "https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/",
+          "twitter:description": "Welcome to the Firecrawl Test Website!",
+          "og:type": "website",
+          "twitter:image": "https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/_astro/firecrawl-wordmark.BQ9oBVlk.png",
+          "ogDescription": "Welcome to the Firecrawl Test Website!",
+          "og:description": "Welcome to the Firecrawl Test Website!",
+          "og:url": "https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/",
+          "viewport": "width=device-width,initial-scale=1",
+          "generator": "Astro v5.16.0",
+          "twitter:title": "Firecrawl Test Website",
+          "language": "en",
+          "ogImage": "https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/_astro/firecrawl-wordmark.BQ9oBVlk.png",
+          "twitter:card": "summary_large_image",
+          "title": "Firecrawl Test Website",
+          "description": "Welcome to the Firecrawl Test Website!",
+          "ogTitle": "Firecrawl Test Website",
+          "og:title": "Firecrawl Test Website",
+          "ogUrl": "https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/",
+          "favicon": "https://firecrawl-test-site.vercel.app/favicon.png",
+          "scrapeId": "019ea600-20e0-72a2-ba76-26a1201290ff",
+          "sourceURL": "https://firecrawl-test-site.vercel.app",
+          "url": "https://firecrawl-test-site.vercel.app",
+          "statusCode": 200,
+          "contentType": "text/html; charset=utf-8",
+          "proxyUsed": "basic",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "links": [
+          "https://firecrawl.dev/",
+          "https://firecrawl-test-site.vercel.app/blog",
+          "https://firecrawl-test-site.vercel.app/about"
+        ]
+      }
+    },
+    "raw_sample": "{\"success\":true,\"data\":{\"markdown\":\"Firecrawl Test Site\\n===================\\n\\nWelcome to the [Firecrawl](https://firecrawl.dev/)\\n test website. This site is designed to provide a stable, deterministic environment for testing web scraping and crawling functionality.\\n\\n[Firecrawl](https://firecrawl.dev/)\\n is a powerful open-source API that transforms any website into clean, LLM-ready markdown or structured data. This test site contains various content types and structures to validate scraping capabilities.\\n\\nThis website contains **no real content** and is not intended to be used for production purposes. It is designed to provide a stable, deterministic environment for testing web scraping and crawling functionality. Content may be outdated or inaccurate. Anything you see here is purely for testing purposes, and does not represent any real content. [Learn more about Firecrawl](https://firecrawl.dev/)\\n.\\n\\nThe [test blog](https://firecrawl-test-site.vercel.app/blog)\\n contains sample posts, learn more on the [about page](https://firecrawl-test-site.vercel.app/about)\\n. For more information about Firecrawl, visit [firecrawl.dev](https://firecrawl.dev/)\\n.\",\"metadata\":{\"og:image\":\"https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/_astro/firecrawl-wordmark.BQ9oBVlk.png\",\"twitter:url\":\"https://firecrawl-test-site-f62rmc7qz-side-guide.vercel.app/\",\"twitter:description\":\"Welcome to the Firecrawl Test Website!\",\"og:type\":\"website\",\"twitter:image\":\"https://firecrawl-tes",
+    "curl_returncode": 0,
+    "curl_stderr": ""
+  }
+}
